@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-17T05:40:53.796Z
-modified: 2026-12-17T05:42:11.055Z
+modified: 2026-12-17T19:48:08.479Z
 ---
 Erguida no centro de uma vasta planície oriental, **Jingyuan** é uma das maiores metrópoles de Avarra, protegida ao **norte** por uma cadeia de montanhas escarpadas e cercada por três anéis concêntricos de muralhas — cada qual construído em pedra e tijolo por uma dinastia distinta e rasgado por portões monumentais alinhados aos pontos cardeais. Toda a planta da capital foi traçada para materializar a cosmologia imperial: descendo das represas do norte, três rios artificiais — o **Canal do Poente**, o **Canal Central** e o **Canal do Levante** — atravessam a cidade de norte a sul sob dezenas de pontes arqueadas, formando com as grandes avenidas uma rede geométrica que funciona, em escala urbana, como um colossal **Símbolo Sagrado**.
 
@@ -16,9 +16,6 @@ No ponto mais elevado do coração da capital ergue-se a **Cidade do Mandato**, 
 
 Acima dos telhados curvos de todos esses bairros erguem-se campanários públicos afinados em frequências específicas, formando uma rede acústica capaz de transmitir alertas, decretos e comandos ritualizados de uma muralha à outra. Em períodos de emergência, toda a capital opera como um único instrumento musical de proporções gigantescas; diz a tradição que, se os **Nove Sinos** — distribuídos entre os pontos cardeais e o centro da Cidade do Mandato — forem tocados simultaneamente, o **Selo da Continuidade** será capaz de estabilizar uma **Rasura** em escala regional, embora o **Tribunal das Emendas** jamais tenha autorizado uma demonstração pública desse poder.
 
-##   
-
-##   
 
 ## As Grandes Províncias Imperiais
 
