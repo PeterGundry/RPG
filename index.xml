@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Quartz 5</title>
+      <link>https://petergundry.github.io/RPG</link>
+      <description>Last 10 notes on Quartz 5</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>let&#039;s larp</title>
+    <link>https://petergundry.github.io/RPG/let's-larp</link>
+    <guid>https://petergundry.github.io/RPG/let's-larp</guid>
+    <description><![CDATA[ JANE! YOUR LANE. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 02:46:25 GMT</pubDate>
+  </item><item>
+    <title>Welcome to Quartz</title>
+    <link>https://petergundry.github.io/RPG/</link>
+    <guid>https://petergundry.github.io/RPG/</guid>
+    <description><![CDATA[ This is a blank Quartz installation. See the documentation for how to get started. ]]></description>
+    <pubDate>Wed, 23 Aug 2023 19:09:04 GMT</pubDate>
+  </item><item>
+    <title>Tag Index</title>
+    <link>https://petergundry.github.io/RPG/tags/</link>
+    <guid>https://petergundry.github.io/RPG/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:02:40 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
