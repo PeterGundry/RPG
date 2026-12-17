@@ -1,0 +1,42 @@
+name: Atualizar Guia de Avarra
+on:
+  push:
+    branches: [notas]
+
+concurrency: pages
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: test -s content/index.md
+      - uses: quartz-community/action@3bece8acc3f94316e0f0962d70d22f98125c52bc
+        with:
+          quartz-version: "5.5.0"
+          directory: content
+          base-url: petergundry.github.io/RPG
+          configuration: |
+            configuration:
+              pageTitle: Quartz 5
+            plugins:
+              - source: "@quartz-themes/core"
+                enabled: true
+                options:
+                  theme: default
+                  mode: both
+
+  publicar:
+    needs: gerar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
