@@ -1,39 +1,17 @@
 ---
 publish: true
-created: 2026-12-17T20:23:11.621Z
-modified: 2026-12-18T00:51:25.886Z
----
-
-title: Província de Jingyuan  
 aliases:
-
-- Jingyuan, província
-    
-- Território Central Imperial  
-    type: province  
-    country: "[[Império de Yunjin]]"  
-    continent: "[[Yunlai]]"  
-    capital: "[[Jingyuan - Capital Imperial]]"  
-    major-city: "[[Jingyuan - Capital Imperial]]"  
-    tags:
-    
-- rasura/yunjin
-    
-- rasura/provincias
-    
-- rasura/geografia  
-    related:
-    
-- "[[Império de Yunjin]]"
-    
-- "[[Jingyuan - Capital Imperial]]"
-    
-- "[[Rio Lian]]"
-    
-- "[[Rio Qing]]"
-    
-
+  - Jingyuan, província
+  - Território Central Imperial
+title: Província de Jingyuan
+created: 2026-12-17T20:23:11.621Z
+modified: 2026-12-18T00:54:39.864Z
+tags:
+  - rasura/yunjin
+  - rasura/provincias
+  - rasura/geografia
 ---
+
 
 # Província de Jingyuan
 
