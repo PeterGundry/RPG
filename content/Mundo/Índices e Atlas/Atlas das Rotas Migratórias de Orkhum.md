@@ -1,7 +1,16 @@
 ---
 publish: true
+aliases:
+  - Atlas de Orkhun
+  - Rotas das Sete Bandeiras
+title: Atlas das Rotas Migratórias de Orkhun
 created: 2026-12-17T21:05:38.293Z
-modified: 2026-12-18T00:37:01.442Z
+modified: 2026-12-18T01:08:27.104Z
+tags:
+  - rasura/geografia
+  - rasura/orkhun
+  - rasura/atlas
+  - rasura/migracoes
 ---
 
 
