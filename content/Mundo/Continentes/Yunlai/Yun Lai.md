@@ -1,7 +1,15 @@
 ---
 publish: true
+aliases:
+  - Atlas de Yunlai
+  - Geografia de Yunlai
+title: Índice de Yunlai
 created: 2026-12-17T05:37:32.029Z
-modified: 2026-12-18T00:35:13.638Z
+modified: 2026-12-18T01:18:42.764Z
+tags:
+  - rasura/indices
+  - rasura/geografia
+  - rasura/yunlai
 ---
 
 
