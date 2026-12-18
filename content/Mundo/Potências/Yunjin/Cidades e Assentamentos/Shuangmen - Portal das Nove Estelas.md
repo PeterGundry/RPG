@@ -6,7 +6,7 @@ aliases:
   - Cidade das Duas Portas
 title: Shuangmen - Portal das Nove Estelas
 created: 2026-12-17T20:28:33.815Z
-modified: 2026-12-18T01:07:36.820Z
+modified: 2026-12-18T03:52:57.082Z
 tags:
   - rasura/yunlai
   - rasura/yunjin
@@ -14,7 +14,6 @@ tags:
   - rasura/fronteiras
   - rasura/orkhun
 ---
-
 
 ---
 

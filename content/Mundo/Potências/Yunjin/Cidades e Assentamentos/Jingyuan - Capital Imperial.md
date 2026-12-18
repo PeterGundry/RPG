@@ -6,7 +6,7 @@ aliases:
   - Capital de Yunjin
 title: Jingyuan - Capital Imperial
 created: 2026-12-17T20:28:33.815Z
-modified: 2026-12-18T02:41:20.928Z
+modified: 2026-12-18T03:52:48.521Z
 tags:
   - rasura/yunlai
   - rasura/yunjin
@@ -14,24 +14,6 @@ tags:
   - rasura/arquitetura
 ---
 
----
-title: Lianhai
-aliases:
-- Porto das Águas Orientais
-type: city
-country: '[[Império de Yunjin]]'
-province: '[[Província de Haizhou]]'
-continent: '[[Yunlai]]'
-climate: temperado marítimo
-tags:
-- rasura/yunjin
-- rasura/cidades
-- rasura/geografia
-- rasura/arquitetura
-related:
-- '[[Império de Yunjin]]'
-- '[[Província de Haizhou]]'
-- '[[Yunlai]]'
 ---
 
 # Lianhai
