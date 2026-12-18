@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-17T05:37:32.029Z
-modified: 2026-12-17T21:00:30.059Z
+modified: 2026-12-18T00:35:13.638Z
 ---
 
 
@@ -227,4 +227,4 @@ União política de povos nômades e comunidades pastoris, organizada em sete gr
     
 - [[Tratado das Nove Pegadas]]
     
-- [[Índice Geográfico de Avarra]]
+- [[Avarra]]
