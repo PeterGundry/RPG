@@ -1,251 +1,62 @@
 ---
 publish: true
-aliases:
-  - Território de Temir
-  - Caminho do Ferro Antigo
 title: Migrações de Temir
 created: 2026-12-17T23:07:50.344Z
-modified: 2026-12-18T04:25:01.594Z
+modified: 2026-12-18T16:49:52.299Z
 tags:
-  - rasura/geografia
   - rasura/orkhun
   - rasura/migracoes
-  - rasura/territorios
+  - rasura/geografia
 ---
 
-# Território de Temir
 
-_Os Planaltos do Ferro_
+# Migrações de Temir
+*Circuito sazonal e território de pastoreio*
 
-> [!quote] Provérbio dos ferreiros  
-> "O metal conhece o fogo, a pedra conhece o tempo e o artesão conhece a medida entre ambos."
+> [!quote] Tradição das estepes
+> “O caminho não é uma linha no chão; é a lembrança de onde haverá água quando a estação mudar.”
 
-## 1. Caracterização territorial
+## 1. Caracterização do circuito
 
-Temir ocupa as regiões montanhosas e os planaltos ocidentais do território de Orkhun, em uma zona de transição entre as grandes estepes e a Cordilheira de Qor.
+O circuito de Temir corresponde às rotas sazonais utilizadas pelas comunidades de Temir. A migração considera a disponibilidade de água, o crescimento das gramíneas, a proteção contra os ventos, a condição dos caminhos e as necessidades dos rebanhos. O território não é percorrido por todas as famílias da mesma maneira: cada comunidade mantém trajetos próprios, mas reconhece áreas de passagem e pontos de reunião compartilhados.
 
-A paisagem é marcada por elevações rochosas, vales estreitos, encostas de altitude, planaltos minerais e campos de gramíneas resistentes.
+## 2. Pontos territoriais de referência
 
-Sua importância dentro da Confederação está relacionada à metalurgia, à mineração e à produção de ferramentas, armas e equipamentos utilizados pelas comunidades das estepes.
+O principal centro de referência é [[Temir-Obo]]. A região de maior identidade geográfica é [[Cordilheira de Qor]]. Entre os pontos utilizados durante a estação quente está [[Campos de Erden]]; durante o período frio, as comunidades procuram áreas como [[Bosque de Altan]].
 
-O território abriga depósitos de ferro, cobre, estanho e diferentes minerais empregados na fabricação de ligas metálicas.
+## 3. Ciclo anual
 
-A população possui uma organização parcialmente sedentária. Algumas comunidades acompanham os rebanhos entre pastagens de diferentes altitudes, enquanto outras permanecem próximas às oficinas, minas e fontes de matéria-prima.
-
-O principal assentamento é [[Temir-Obo]], uma aldeia metalúrgica que concentra oficinas, depósitos minerais, forjas e residências permanentes.
-
-## 2. Relevo e formação do terreno
-
-Temir apresenta terreno acidentado, com grandes planaltos interrompidos por cadeias montanhosas.
-
-As áreas mais altas possuem afloramentos de pedra, campos de altitude e pequenas bacias naturais.
-
-Os vales possuem solos mais férteis e concentram cursos de água, pequenas florestas e áreas de pastoreio.
-
-As regiões minerais estão distribuídas principalmente nas encostas e nos territórios de transição entre os planaltos e as montanhas.
-
-Ao sul, o território desce gradualmente em direção às estepes centrais de Khar-Teng.
-
-A oeste, aproxima-se das passagens montanhosas de Qor e dos territórios de Borjigin.
-
-## 3. Clima
-
-O clima de Temir é continental de altitude.
-
-Os verões são relativamente amenos nos planaltos, mas podem apresentar temperaturas elevadas nos vales.
-
-Os invernos são rigorosos nas regiões elevadas, com ocorrência de neve e ventos intensos.
-
-A primavera é marcada pelo degelo e pela recuperação das pastagens.
-
-O outono costuma ser seco e apresenta redução rápida da temperatura durante a noite.
-
-A variação climática conforme a altitude permite que as comunidades utilizem diferentes áreas de pastoreio ao longo do ano.
-
-## 4. Vegetação
-
-A vegetação de Temir é distribuída em faixas de altitude.
-
-Nos vales predominam gramíneas, pequenos arbustos e árvores resistentes ao frio.
-
-Nas encostas existem pinheiros, cedros, arbustos alpinos e pequenas florestas.
-
-Os planaltos mais elevados apresentam vegetação rasteira, flores de altitude e espécies de raízes profundas.
-
-São comuns:
-
-- Gramíneas de altitude.
-    
-- Artemísias.
-    
-- Pinheiros.
-    
-- Cedros.
-    
-- Abetos.
-    
-- Arbustos de regiões frias.
-    
-- Flores alpinas.
-    
-- Musgos e plantas rasteiras.
-    
-
-A madeira é utilizada em estruturas de construção, carroças, ferramentas e componentes das forjas.
-
-## 5. Fauna
-
-O território abriga cabras selvagens, cervos de montanha, lobos, raposas, marmotas e diferentes aves de rapina.
-
-Nas regiões mais elevadas são encontrados animais adaptados ao frio e ao terreno rochoso.
-
-Os rebanhos domésticos incluem cavalos, ovelhas, caprinos e animais de tração.
-
-As cabras e os animais de montanha possuem grande importância para as comunidades que vivem nas regiões mais acidentadas.
-
-## 6. Organização dos assentamentos
-
-Os assentamentos de Temir são divididos entre comunidades pastoris e centros permanentes de produção.
-
-As aldeias de maior dimensão ficam próximas às fontes de minerais e aos caminhos utilizados para transportar matérias-primas.
-
-As casas são construídas com pedra, madeira e revestimentos de feltro.
-
-As oficinas possuem paredes resistentes e estruturas de ventilação para permitir o funcionamento dos fornos.
-
-As comunidades pastoris utilizam ger e acompanham os rebanhos entre os campos dos vales e as pastagens de altitude.
-
-### Principais localidades
-
-**Temir-Obo:** maior assentamento metalúrgico.
-
-**Vale do Ferro:** região de minas e depósitos minerais.
-
-**Campos de Erden:** pastagens elevadas utilizadas durante o verão.
-
-**Desfiladeiro de Karak:** passagem rochosa entre os planaltos.
-
-**Bosque de Altan:** floresta de altitude e região de abrigo.
-
-**Fonte de Tömör:** nascente utilizada pelas oficinas e comunidades.
-
-**Passagem das Bigornas:** antigo caminho de transporte de metais.
-
-## 7. Circuito migratório anual
-
-Temir realiza migrações predominantemente verticais.
-
-As comunidades se deslocam entre vales protegidos e campos elevados, acompanhando as mudanças de temperatura e vegetação.
-
-|Período|Região|Característica|
+| Período | Condição predominante | Atividade |
 |---|---|---|
-|Despertar|Vale do Ferro|Recuperação dos rebanhos|
-|Ascensão|Campos de Erden|Pastagens de altitude|
-|Plenitude|Planaltos centrais|Criação e circulação|
-|Colheita|Passagem das Bigornas|Transporte e armazenamento|
-|Recolhimento|Bosque de Altan|Abrigo e proteção|
+| Despertar | Degelo e primeiras gramíneas | Retorno e reorganização dos rebanhos |
+| Ascensão | Crescimento da vegetação | Expansão das pastagens e deslocamentos |
+| Plenitude | Maior disponibilidade de recursos | Acampamentos de verão, feiras e encontros |
+| Colheita | Secagem da vegetação e queda de temperatura | Conservação de alimentos e preparação de equipamentos |
+| Recolhimento | Frio, vento e neve | Permanência em vales e assentamentos protegidos |
 
-### Primavera — Vale do Ferro
+A migração de Temir é predominantemente vertical. As comunidades deslocam-se entre vales protegidos e campos de altitude, acompanhando temperatura, vegetação e disponibilidade de pastagens. Os centros de metalurgia permanecem ativos em assentamentos permanentes, enquanto rebanhos e oficinas menores acompanham as rotas.
 
-Os rebanhos deixam os campos de inverno e retornam às áreas de pastagem.
+**Primavera — Vale do Ferro:** os rebanhos retornam às pastagens baixas e as oficinas retomam a produção. Ferramentas, ferraduras e peças de carroça são reparadas.
 
-As oficinas retomam suas atividades em maior escala, e os trabalhadores realizam reparos nas ferramentas e equipamentos.
+**Verão — Campos de Erden:** as comunidades ocupam planaltos de altitude, onde as temperaturas são mais amenas e a vegetação oferece alimento aos animais.
 
-### Verão — Campos de Erden
+**Outono — Passagem das Bigornas:** o transporte de minérios, ligas e ferramentas aumenta. Os grupos descem para áreas de menor altitude e organizam o armazenamento.
 
-As comunidades ocupam os planaltos de maior altitude.
+**Inverno — Bosque de Altan:** vales e florestas oferecem proteção contra vento e neve. [[Temir-Obo]] recebe maior concentração de artesãos e famílias.
 
-A vegetação oferece boas condições para o pastoreio, e as temperaturas são mais amenas.
+O [[Caminho do Ferro Antigo]] conecta as oficinas de Temir aos corredores de Borjigin e às passagens da [[Cordilheira de Qor]].
 
-### Outono — Passagem das Bigornas
+## 4. Estruturas de viagem
 
-O deslocamento acompanha os caminhos de transporte das matérias-primas.
+As comunidades transportam ger, feltros, carroças, utensílios, ferramentas, alimentos e objetos familiares. A distância percorrida depende do tipo de rebanho, do clima e do acesso à água. Os grupos mantêm pontos de repouso, locais de coleta de lenha e áreas de reunião que fazem parte da memória territorial do ulus.
 
-As famílias transferem equipamentos para as regiões de menor altitude e organizam o armazenamento dos alimentos.
+## 5. Relações com outros uluses
 
-### Inverno — Bosque de Altan
+O circuito de Temir possui pontos de contato com as rotas dos uluses vizinhos. Essas conexões são utilizadas para feiras, casamentos, troca de animais, transporte de materiais e participação no [[Kurultai das Sete Bandeiras]].
 
-Os grupos utilizam vales protegidos e áreas de floresta.
-
-Os assentamentos permanentes de Temir-Obo recebem maior concentração de habitantes, e as oficinas continuam produzindo ferramentas e equipamentos.
-
-## 8. Arquitetura
-
-A arquitetura de Temir é caracterizada pela utilização de pedra, madeira e materiais metálicos.
-
-As casas permanentes possuem fundações de pedra, paredes espessas e telhados inclinados.
-
-As oficinas são construídas com espaços amplos e áreas destinadas a fornos, bigornas e armazenamento de carvão.
-
-Os assentamentos pastoris utilizam ger, frequentemente acompanhados de estruturas auxiliares para armazenamento de ferramentas.
-
-As construções de maior importância possuem detalhes metálicos e inscrições geométricas.
-
-## 9. Tecnologia e metalurgia
-
-Temir é o principal centro metalúrgico da Confederação.
-
-Suas forjas são conhecidas por utilizar estruturas desmontáveis e equipamentos que podem ser transportados entre diferentes assentamentos.
-
-A fabricação de ferramentas é organizada por famílias de artesãos, que preservam técnicas específicas de tratamento de metais.
-
-Os principais produtos incluem:
-
-- Ferraduras.
-    
-- Facas.
-    
-- Pontas de lança.
-    
-- Pontas de flecha.
-    
-- Ferragens de carroças.
-    
-- Selas reforçadas.
-    
-- Ferramentas agrícolas.
-    
-- Placas de armadura.
-    
-- Ferramentas de mineração.
-    
-- Componentes de estruturas móveis.
-    
-
-As técnicas de metalurgia são combinadas com inscrições de Símbolos Sagrados em objetos especiais.
-
-## 10. Economia
-
-A economia de Temir depende da mineração, metalurgia, criação de animais e comércio.
-
-O ferro é a principal matéria-prima comercial, mas cobre, estanho e outros materiais também possuem grande importância.
-
-Os artesãos comercializam seus produtos em Kar-Tuva, nos mercados de Khar-Teng e nos centros de troca de Bei-Tai.
-
-As oficinas recebem em troca alimentos, couro, tecidos, madeira, animais e instrumentos de trabalho.
-
-## 11. Relações territoriais
-
-Temir mantém contato com Borjigin a oeste e Khar-Teng ao sul.
-
-Suas rotas também alcançam Eren-Khul e algumas comunidades de Ak-Orun.
-
-As passagens ocidentais estabelecem ligação com a Cordilheira de Qor e os caminhos comerciais que conduzem a Sahr.
-
-## 12. Referências
+## 6. Documentos relacionados
 
 - [[Ulus Temir]]
-    
-- [[Temir-Obo]]
-    
 - [[Atlas das Rotas Migratórias de Orkhun]]
-    
-- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
-    
-- [[Borjigin]]
-    
-- [[Khar-Teng]]
-    
-- [[Eren-Khul]]
-    
 - [[Confederação de Orkhun]]
+- [[As Sete Bandeiras]]
