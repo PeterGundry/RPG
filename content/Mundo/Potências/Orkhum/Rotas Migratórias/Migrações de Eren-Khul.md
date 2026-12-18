@@ -1,7 +1,16 @@
 ---
 publish: true
+aliases:
+  - Território de Eren-Khul
+  - Caminho das Nove Alturas
+title: Migrações de Eren-Khul
 created: 2026-12-17T23:18:53.198Z
-modified: 2026-12-18T00:47:40.148Z
+modified: 2026-12-18T01:03:13.887Z
+tags:
+  - rasura/geografia
+  - rasura/orkhun
+  - rasura/migracoes
+  - rasura/territorios
 ---
 
 

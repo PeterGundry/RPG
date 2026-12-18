@@ -1,7 +1,16 @@
 ---
 publish: true
+aliases:
+  - Território de Sarga
+  - Circuito do Lago Qara
+title: Migrações de Sarga
 created: 2026-12-17T23:00:54.116Z
-modified: 2026-12-18T00:41:39.039Z
+modified: 2026-12-18T01:03:44.422Z
+tags:
+  - rasura/geografia
+  - rasura/orkhun
+  - rasura/migracoes
+  - rasura/territorios
 ---
 
 

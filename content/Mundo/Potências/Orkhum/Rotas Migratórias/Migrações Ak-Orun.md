@@ -1,7 +1,16 @@
 ---
 publish: true
+aliases:
+  - Território de Ak-Orun
+  - Rota das Neves Brancas
+title: Migrações de Ak-Orun
 created: 2026-12-17T23:05:31.997Z
-modified: 2026-12-18T00:46:42.732Z
+modified: 2026-12-18T01:03:31.790Z
+tags:
+  - rasura/geografia
+  - rasura/orkhun
+  - rasura/migracoes
+  - rasura/territorios
 ---
 
 

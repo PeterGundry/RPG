@@ -1,9 +1,17 @@
 ---
 publish: true
+aliases:
+  - Território de Temir
+  - Caminho do Ferro Antigo
+title: Migrações de Temir
 created: 2026-12-17T23:07:50.344Z
-modified: 2026-12-18T00:41:49.256Z
+modified: 2026-12-18T01:03:51.445Z
+tags:
+  - rasura/geografia
+  - rasura/orkhun
+  - rasura/migracoes
+  - rasura/territorios
 ---
-
 
 # Território de Temir
 

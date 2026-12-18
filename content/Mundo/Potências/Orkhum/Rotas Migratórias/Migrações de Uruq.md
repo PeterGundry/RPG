@@ -1,7 +1,16 @@
 ---
 publish: true
+aliases:
+  - Território de Uruq
+  - Caminho dos Salgueiros
+title: Migrações de Uruq
 created: 2026-12-17T23:00:54.116Z
-modified: 2026-12-18T00:41:27.117Z
+modified: 2026-12-18T01:04:13.347Z
+tags:
+  - rasura/geografia
+  - rasura/orkhun
+  - rasura/migracoes
+  - rasura/territorios
 ---
 
 
