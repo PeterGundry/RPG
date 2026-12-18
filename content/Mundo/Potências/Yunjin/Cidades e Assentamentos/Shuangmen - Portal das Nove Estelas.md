@@ -1,49 +1,20 @@
 ---
 publish: true
-created: 2026-12-17T20:28:33.815Z
-modified: 2026-12-18T00:51:53.439Z
----
 aliases:
+  - Shuangmen
+  - Portal das Nove Estelas
+  - Cidade das Duas Portas
+title: Shuangmen - Portal das Nove Estelas
+created: 2026-12-17T20:28:33.815Z
+modified: 2026-12-18T01:07:36.820Z
+tags:
+  - rasura/yunlai
+  - rasura/yunjin
+  - rasura/geografia/cidades
+  - rasura/fronteiras
+  - rasura/orkhun
+---
 
-- Shuangmen
-
-- Portal das Nove Estelas
-    
-- Cidade das Duas Portas  
-    type: cidade  
-    category: cidade-fronteirica  
-    province: "[[Província de Bei-Tai]]"  
-    country: "[[Império de Yunjin]]"  
-    continent: "[[Yunlai]]"  
-    population: "Aproximadamente 280 mil habitantes"  
-    climate: continental temperado  
-    related:
-    
-- "[[Império de Yunjin]]"
-    
-- "[[Confederação de Orkhun]]"
-    
-- "[[Província de Bei-Tai]]"
-    
-- "[[Kar-Tuva]]"
-    
-- "[[Temür Arslan]]"
-    
-- "[[Duan Shigu]]"
-    
-- "[[Tratado das Nove Pegadas]]"  
-    tags:
-    
-- rasura/yunlai
-    
-- rasura/yunjin
-    
-- rasura/geografia/cidades
-    
-- rasura/fronteiras
-    
-- rasura/orkhun
-    
 
 ---
 

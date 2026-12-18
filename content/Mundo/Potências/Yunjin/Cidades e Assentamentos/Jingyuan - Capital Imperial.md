@@ -1,7 +1,17 @@
 ---
 publish: true
+aliases:
+  - Jingyuan
+  - Cidade dos Mil Pórticos
+  - Capital de Yunjin
+title: Jingyuan - Capital Imperial
 created: 2026-12-17T20:28:33.815Z
-modified: 2026-12-18T00:36:14.366Z
+modified: 2026-12-18T01:07:28.637Z
+tags:
+  - rasura/yunlai
+  - rasura/yunjin
+  - rasura/geografia/cidades
+  - rasura/arquitetura
 ---
 
 

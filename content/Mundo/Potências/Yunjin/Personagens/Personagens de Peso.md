@@ -1,7 +1,16 @@
 ---
 publish: true
+aliases:
+  - Personagens do Império de Yunjin
+  - Corte Imperial de Yunjin
+title: Personagens de Yunjin
 created: 2026-12-17T05:51:32.686Z
-modified: 2026-12-17T19:30:31.237Z
+modified: 2026-12-18T01:08:04.001Z
+tags:
+  - rasura/personagens
+  - rasura/yunlai
+  - rasura/yunjin
+  - rasura/politica
 ---
 
 
