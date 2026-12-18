@@ -4,7 +4,7 @@ aliases:
   - Os picos superiores de Qor
 title: Coroa de Qor
 created: 2026-12-18T03:16:08.080Z
-modified: 2026-12-18T03:16:16.678Z
+modified: 2026-12-18T03:38:17.803Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -33,6 +33,6 @@ Vegetação alpina, líquens, musgos, gramíneas resistentes ao frio e arbustos 
 
 ## 5. Registros relacionados
 
-- [[Índice de Cordilheiras e Montanhas]]
+- [[Mundo/Índices e Atlas/Índice de Cordilheiras e Montanhas]]
 - [[Índice de Passagens e Desfiladeiros]]
 - [[Yunlai]]

@@ -4,7 +4,7 @@ aliases:
   - As elevações meridionais
 title: Montanhas Verdes de Nanshu
 created: 2026-12-18T03:16:08.080Z
-modified: 2026-12-18T03:16:48.454Z
+modified: 2026-12-18T03:38:17.824Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -33,6 +33,6 @@ Bambus, árvores de folhas largas, samambaias, trepadeiras, arbustos floridos, p
 
 ## 5. Registros relacionados
 
-- [[Índice de Cordilheiras e Montanhas]]
+- [[Mundo/Índices e Atlas/Índice de Cordilheiras e Montanhas]]
 - [[Índice de Passagens e Desfiladeiros]]
 - [[Yunlai]]

@@ -4,7 +4,7 @@ aliases:
   - As alturas de Eren-Khul
 title: Planaltos de Suld
 created: 2026-12-17T23:32:35.943Z
-modified: 2026-12-18T03:17:01.742Z
+modified: 2026-12-18T03:38:17.851Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -33,6 +33,6 @@ Gramíneas alpinas, flores baixas, líquens, musgos e arbustos resistentes ao fr
 
 ## 5. Registros relacionados
 
-- [[Índice de Cordilheiras e Montanhas]]
+- [[Mundo/Índices e Atlas/Índice de Cordilheiras e Montanhas]]
 - [[Índice de Passagens e Desfiladeiros]]
 - [[Yunlai]]

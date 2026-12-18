@@ -4,7 +4,7 @@ aliases:
   - As encostas orientais de Qor
 title: Contrafortes de Qorhan
 created: 2026-12-18T03:15:27.858Z
-modified: 2026-12-18T03:15:44.026Z
+modified: 2026-12-18T03:38:17.756Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -33,6 +33,6 @@ Pinheiros, cedros, arbustos de encosta, gramíneas alpinas e salgueiros nos vale
 
 ## 5. Registros relacionados
 
-- [[Índice de Cordilheiras e Montanhas]]
+- [[Mundo/Índices e Atlas/Índice de Cordilheiras e Montanhas]]
 - [[Índice de Passagens e Desfiladeiros]]
 - [[Yunlai]]
