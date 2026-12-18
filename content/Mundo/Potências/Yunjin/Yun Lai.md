@@ -5,7 +5,7 @@ aliases:
   - Geografia de Yunlai
 title: Índice de Yunlai
 created: 2026-12-17T05:37:32.029Z
-modified: 2026-12-18T01:18:42.764Z
+modified: 2026-12-18T04:25:01.699Z
 tags:
   - rasura/indices
   - rasura/geografia
@@ -36,7 +36,7 @@ Esta seção reúne os registros de suas regiões naturais, divisões políticas
 
 |Região|Caracterização|Registro|
 |---|---|---|
-|Cordilheira de Qor|Montanhas, minas, desfiladeiros e florestas de altitude|[[Cordilheira de Qor]]|
+|Cordilheira de Qor|Montanhas, minas, desfiladeiros e florestas de altitude|[[Mundo/Continentes/Yunlai/Cordilheira de QoR]]|
 |Planícies de Lian|Terras agrícolas, canais e grandes rios|[[Planícies de Lian]]|
 |Florestas de Xuelan|Florestas temperadas e recursos florestais|[[Florestas de Xuelan]]|
 |Estepes de Orkhun|Campos abertos e territórios de pastoreio|[[Estepes de Orkhun]]|

@@ -5,7 +5,7 @@ aliases:
   - Corredores Terrestres de Yunlai
 title: Índice de Passagens e Desfiladeiros
 created: 2026-12-18T03:46:28.654Z
-modified: 2026-12-18T03:46:35.447Z
+modified: 2026-12-18T04:25:01.969Z
 tags:
   - rasura/geografia
   - rasura/rotas
@@ -44,7 +44,7 @@ As passagens permitem transportar seda, metais, ferramentas, animais, lã, espec
 ## 5. Navegação
 
 - [[Atlas das Rotas Comerciais]]
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
 - [[Borjigin das Três Colinas]]
 - [[Shuangmen - Portal das Nove Estelas]]
 - [[Confederação de Orkhun]]

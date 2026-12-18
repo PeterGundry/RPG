@@ -5,7 +5,7 @@ aliases:
   - Vegetação de Yunlai
 title: Índice de Florestas e Biomas
 created: 2026-12-18T03:30:51.837Z
-modified: 2026-12-18T03:31:17.306Z
+modified: 2026-12-18T04:25:01.904Z
 tags:
   - rasura/geografia
   - rasura/ecossistemas
@@ -53,4 +53,4 @@ Rios, lagos, pântanos e deltas sustentam peixes, aves migratórias, anfíbios, 
 - [[Estepes de Orkhun]]
 - [[Delta de Yunshui]]
 - [[Costa de Haizhou]]
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]

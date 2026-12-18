@@ -5,7 +5,7 @@ aliases:
   - Sistemas Montanhosos de Yunlai
 title: Índice de Cordilheiras e Montanhas
 created: 2026-12-18T03:38:01.888Z
-modified: 2026-12-18T03:38:24.716Z
+modified: 2026-12-18T04:25:01.929Z
 tags:
   - rasura/geografia
   - rasura/relevo
@@ -18,13 +18,13 @@ tags:
 
 ## 1. Sistemas montanhosos
 
-As montanhas de Yunlai influenciam o clima, a distribuição da água, a vegetação e as rotas de circulação. A oeste, a [[Cordilheira de Qor]] forma o principal sistema montanhoso do continente e alimenta rios que descem em direção às planícies centrais. No sul, as montanhas de Nanshu possuem elevações menores, vales úmidos e encostas agrícolas. No norte, planaltos frios e maciços de altitude conectam as estepes às regiões florestais e lacustres.
+As montanhas de Yunlai influenciam o clima, a distribuição da água, a vegetação e as rotas de circulação. A oeste, a [[Mundo/Continentes/Yunlai/Cordilheira de QoR]] forma o principal sistema montanhoso do continente e alimenta rios que descem em direção às planícies centrais. No sul, as montanhas de Nanshu possuem elevações menores, vales úmidos e encostas agrícolas. No norte, planaltos frios e maciços de altitude conectam as estepes às regiões florestais e lacustres.
 
 ## 2. Registros
 
 | Sistema ou elevação | Região | Características | Registro |
 |---|---|---|---|
-| Cordilheira de Qor | Oeste de Yunlai | Cadeias paralelas, desfiladeiros e minas | [[Cordilheira de Qor]] |
+| Cordilheira de Qor | Oeste de Yunlai | Cadeias paralelas, desfiladeiros e minas | [[Mundo/Continentes/Yunlai/Cordilheira de QoR]] |
 | Coroa de Qor | Núcleo elevado de Qor | Picos mais altos e neve persistente | [[Coroa de Qor]] |
 | Contrafortes de Qorhan | Leste da cordilheira | Colinas minerais e vales de acesso | [[Contrafortes de Qorhan]] |
 | Montanhas Verdes de Nanshu | Sul de Yunlai | Encostas úmidas e terraços agrícolas | [[Montanhas Verdes de Nanshu]] |
@@ -42,7 +42,7 @@ As montanhas fornecem ferro, cobre, estanho, pedra de construção, quartzo, jad
 
 ## 5. Navegação
 
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
 - [[Índice de Passagens e Desfiladeiros]]
 - [[Índice de Rios de Yunlai]]
 - [[Temir-Obo]]

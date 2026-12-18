@@ -5,7 +5,7 @@ aliases:
   - Território de Qorhan
 title: Província de Qorhan
 created: 2026-12-17T20:25:11.781Z
-modified: 2026-12-18T01:59:06.155Z
+modified: 2026-12-18T04:25:01.488Z
 tags:
   - rasura/yunjin
   - rasura/provincias
@@ -27,7 +27,7 @@ A identidade da província está associada a mineração, metalurgia, engenharia
 
 ## 2. Localização e limites
 
-Qorhan ocupa as regiões ocidentais de Yunjin e acompanha os contrafortes orientais da [[Cordilheira de Qor]].
+Qorhan ocupa as regiões ocidentais de Yunjin e acompanha os contrafortes orientais da [[Mundo/Continentes/Yunlai/Cordilheira de QoR]].
 
 A província mantém ligações administrativas e comerciais com as províncias vizinhas. Seus limites são reconhecidos por marcos territoriais, cursos de água, estradas oficiais e registros do Ministério da Administração Civil. Em algumas áreas, as fronteiras administrativas atravessam ecossistemas contínuos, razão pela qual a vegetação e a fauna não se restringem às divisões políticas.
 
@@ -84,7 +84,7 @@ Qorhan se relaciona com Xuelan por rotas florestais e com as regiões de Bei-Tai
 - [[Fenglu]]
 - [[Qingshan]]
 - [[Hualing]]
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
 - [[Passagem de Qorhan]]
 - [[Rio Heshui]]
 

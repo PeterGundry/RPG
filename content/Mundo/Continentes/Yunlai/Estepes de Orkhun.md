@@ -4,7 +4,7 @@ aliases:
   - Estepes de Orkhun
 title: Estepes de Orkhun
 created: 2026-12-17T22:15:06.367Z
-modified: 2026-12-18T01:35:25.732Z
+modified: 2026-12-18T04:25:01.558Z
 tags:
   - rasura/yunlai
   - rasura/geografia
@@ -29,7 +29,7 @@ A região não é inteiramente homogênea. As estepes centrais são mais abertas
 
 O relevo predominante é formado por planícies onduladas e colinas arredondadas. Pequenos planaltos interrompem a continuidade dos campos, enquanto vales fluviais oferecem corredores naturais de água e vegetação mais densa.
 
-A oeste, o terreno se eleva gradualmente em direção à [[Cordilheira de Qor]]. Ao norte, surgem planaltos frios e vales protegidos. A leste, os campos se aproximam de regiões lacustres e florestas descontínuas. Ao sul, as estepes fazem transição para as terras agrícolas de [[Bei-Tai]].
+A oeste, o terreno se eleva gradualmente em direção à [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]. Ao norte, surgem planaltos frios e vales protegidos. A leste, os campos se aproximam de regiões lacustres e florestas descontínuas. Ao sul, as estepes fazem transição para as terras agrícolas de [[Bei-Tai]].
 
 ## 3. Clima
 

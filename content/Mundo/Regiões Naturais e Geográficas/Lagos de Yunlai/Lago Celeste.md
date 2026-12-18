@@ -4,7 +4,7 @@ aliases:
   - O lago de altitude de Qor
 title: Lago Celeste
 created: 2026-12-18T03:42:24.645Z
-modified: 2026-12-18T03:44:15.648Z
+modified: 2026-12-18T04:25:01.945Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -17,7 +17,7 @@ tags:
 
 ## 1. Caracterização geográfica
 
-O Lago Celeste ocupa uma depressão rochosa de altitude na [[Cordilheira de Qor]]. É alimentado pelo degelo, por nascentes subterrâneas e por pequenos cursos de água. Suas margens são íngremes em alguns pontos e mais abertas em pequenas áreas de cascalho e campos alpinos.
+O Lago Celeste ocupa uma depressão rochosa de altitude na [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]. É alimentado pelo degelo, por nascentes subterrâneas e por pequenos cursos de água. Suas margens são íngremes em alguns pontos e mais abertas em pequenas áreas de cascalho e campos alpinos.
 
 ## 2. Uso humano e importância regional
 
@@ -33,7 +33,7 @@ Gramíneas alpinas, líquens, musgos, flores resistentes ao frio e arbustos baix
 
 ## 5. Relações naturais e hidrográficas
 
-[[Rio Heshui]], [[Cordilheira de Qor]]
+[[Rio Heshui]], [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
 
 ## 6. Referências
 

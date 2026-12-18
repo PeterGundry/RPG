@@ -4,7 +4,7 @@ aliases:
   - Corredor oriental das montanhas
 title: Passagem de Qorhan
 created: 2026-12-18T03:47:04.314Z
-modified: 2026-12-18T03:47:55.328Z
+modified: 2026-12-18T04:25:02.064Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -29,7 +29,7 @@ Pinheiros, cedros, gramíneas de altitude e arbustos de vale acompanham a estrad
 
 ## 4. Localidades e rotas associadas
 
-[[Dazheng]], [[Fenglu]], [[Cordilheira de Qor]], [[Borjigin das Três Colinas]]
+[[Dazheng]], [[Fenglu]], [[Mundo/Continentes/Yunlai/Cordilheira de QoR]], [[Borjigin das Três Colinas]]
 
 ## 5. Infraestrutura
 

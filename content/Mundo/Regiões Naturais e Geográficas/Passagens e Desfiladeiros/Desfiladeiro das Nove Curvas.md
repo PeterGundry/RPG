@@ -4,7 +4,7 @@ aliases:
   - Grande travessia da Cordilheira de Qor
 title: Desfiladeiro das Nove Curvas
 created: 2026-12-18T03:47:04.314Z
-modified: 2026-12-18T03:47:10.032Z
+modified: 2026-12-18T04:25:02.012Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -17,7 +17,7 @@ tags:
 
 ## 1. Caracterização geográfica
 
-O Desfiladeiro das Nove Curvas é uma passagem estreita que atravessa um setor elevado da [[Cordilheira de Qor]]. O caminho acompanha encostas rochosas, curvas sucessivas, pontes e pequenas plataformas de repouso. Em determinados trechos, paredões de pedra limitam a visibilidade e tornam necessária a construção de muros de contenção.
+O Desfiladeiro das Nove Curvas é uma passagem estreita que atravessa um setor elevado da [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]. O caminho acompanha encostas rochosas, curvas sucessivas, pontes e pequenas plataformas de repouso. Em determinados trechos, paredões de pedra limitam a visibilidade e tornam necessária a construção de muros de contenção.
 
 ## 2. Circulação e utilização
 
@@ -29,7 +29,7 @@ As encostas possuem coníferas, arbustos de altitude, musgos e gramíneas resist
 
 ## 4. Localidades e rotas associadas
 
-[[Cordilheira de Qor]], [[Dazheng]], [[Borjigin das Três Colinas]], [[Caminho das Nove Curvas]]
+[[Mundo/Continentes/Yunlai/Cordilheira de QoR]], [[Dazheng]], [[Borjigin das Três Colinas]], [[Caminho das Nove Curvas]]
 
 ## 5. Infraestrutura
 

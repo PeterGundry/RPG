@@ -4,7 +4,7 @@ aliases:
   - Travessia de Qor
 title: Caminho das Nove Curvas
 created: 2026-12-18T04:16:13.866Z
-modified: 2026-12-18T04:16:31.508Z
+modified: 2026-12-18T04:25:02.117Z
 tags:
   - rasura/comercio
   - rasura/rotas
@@ -24,7 +24,7 @@ Caminho das Nove Curvas é uma rota de circulação comercial que conecta as cid
 
 ## 2. Geografia e condições naturais
 
-O caminho atravessa a [[Cordilheira de Qor]] por vales estreitos, encostas, pontes de pedra e o [[Desfiladeiro das Nove Curvas]]. O percurso alterna trechos de floresta montanhosa, áreas rochosas, planaltos e descidas para regiões mais secas.
+O caminho atravessa a [[Mundo/Continentes/Yunlai/Cordilheira de QoR]] por vales estreitos, encostas, pontes de pedra e o [[Desfiladeiro das Nove Curvas]]. O percurso alterna trechos de floresta montanhosa, áreas rochosas, planaltos e descidas para regiões mais secas.
 
 O clima predominante ao longo do percurso é frio nas altitudes, temperado nos vales e mais seco no lado ocidental. Como a rota atravessa diferentes altitudes e ambientes, as condições variam entre trechos e estações. Chuvas, neve, ventos, cheias e alterações na disponibilidade de água podem afetar o tempo de viagem e a escolha dos caminhos.
 
@@ -56,7 +56,7 @@ Os guias recomendam que a caravana atravesse os trechos estreitos em grupos meno
 
 ## 8. Registros relacionados
 
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
 - [[Dazheng]]
 - [[Passagem de Qorhan]]
 - [[Desfiladeiro das Nove Curvas]]

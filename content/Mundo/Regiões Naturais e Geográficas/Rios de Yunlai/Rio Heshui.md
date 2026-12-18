@@ -4,7 +4,7 @@ aliases:
   - Rio das montanhas de Qor
 title: Rio Heshui
 created: 2026-12-18T03:48:34.252Z
-modified: 2026-12-18T03:49:21.053Z
+modified: 2026-12-18T04:25:02.092Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -17,7 +17,7 @@ tags:
 
 ## 1. Caracterização
 
-O Rio Heshui nasce nas encostas orientais da [[Cordilheira de Qor]] e desce por vales estreitos antes de alcançar regiões de menor altitude. Seu curso possui trechos rápidos, corredeiras, quedas d’água e áreas de correnteza mais calma próximas aos assentamentos.
+O Rio Heshui nasce nas encostas orientais da [[Mundo/Continentes/Yunlai/Cordilheira de QoR]] e desce por vales estreitos antes de alcançar regiões de menor altitude. Seu curso possui trechos rápidos, corredeiras, quedas d’água e áreas de correnteza mais calma próximas aos assentamentos.
 
 ## 2. Importância geográfica e econômica
 
@@ -29,7 +29,7 @@ As margens apresentam salgueiros, arbustos de vale, pinheiros, gramíneas e vege
 
 ## 4. Localidades e regiões associadas
 
-[[Dazheng]], [[Fenglu]], [[Cordilheira de Qor]], [[Província de Qorhan]]
+[[Dazheng]], [[Fenglu]], [[Mundo/Continentes/Yunlai/Cordilheira de QoR]], [[Província de Qorhan]]
 
 ## 5. Relações hidrográficas
 

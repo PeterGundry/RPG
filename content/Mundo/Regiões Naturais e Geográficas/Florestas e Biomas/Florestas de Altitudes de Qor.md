@@ -4,7 +4,7 @@ aliases:
   - Coníferas e campos alpinos
 title: Florestas de Altitude de Qor
 created: 2026-12-18T03:18:01.963Z
-modified: 2026-12-18T03:18:28.797Z
+modified: 2026-12-18T04:25:01.732Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -29,7 +29,7 @@ A madeira abastece construções e oficinas de montanha. Plantas medicinais, res
 
 ## 4. Regiões e localidades associadas
 
-[[Cordilheira de Qor]], [[Coroa de Qor]], [[Rio Heshui]], [[Lago Celeste]]
+[[Mundo/Continentes/Yunlai/Cordilheira de QoR]], [[Coroa de Qor]], [[Rio Heshui]], [[Lago Celeste]]
 
 ## 5. Relações ecológicas
 

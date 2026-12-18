@@ -5,7 +5,7 @@ aliases:
   - Caminho das Nove Alturas
 title: Migrações de Eren-Khul
 created: 2026-12-17T23:18:53.198Z
-modified: 2026-12-18T01:03:22.297Z
+modified: 2026-12-18T04:25:01.634Z
 tags:
   - rasura/geografia
   - rasura/orkhun
@@ -231,7 +231,7 @@ As relações com as cidades imperiais de Qorhan e Bei-Tai são particularmente 
     
 - [[Atlas das Rotas Migratórias de Orkhun]]
     
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
     
 - [[Temir]]
     

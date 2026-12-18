@@ -4,7 +4,7 @@ aliases:
   - Cidade das Forjas Orientais
 title: Dazheng
 created: 2026-12-17T20:28:33.815Z
-modified: 2026-12-18T02:41:11.509Z
+modified: 2026-12-18T04:25:01.518Z
 tags:
   - rasura/yunjin
   - rasura/cidades
@@ -27,7 +27,7 @@ A cidade possui uma população composta por famílias locais, comerciantes, art
 
 ## 2. Localização e ambiente
 
-Dazheng ocupa um vale amplo nas encostas orientais da [[Cordilheira de Qor]]. Montanhas e colinas cercam a cidade, enquanto o leito do [[Rio Heshui]] acompanha parte de sua área urbana.
+Dazheng ocupa um vale amplo nas encostas orientais da [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]. Montanhas e colinas cercam a cidade, enquanto o leito do [[Rio Heshui]] acompanha parte de sua área urbana.
 
 O clima predominante é frio nas alturas e temperado nos vales. A paisagem inclui montanhas arborizadas, afloramentos rochosos, fumaça de fornos, pontes de pedra e encostas com pinheiros. Ao longe aparecem caminhos de mineração e pequenas povoações de vale.
 
@@ -84,7 +84,7 @@ A Feira das Forjas apresenta ferramentas, peças mecânicas e armas produzidas p
 
 ## 10. Relações e rotas
 
-Dazheng está ligada às minas e passagens da [[Cordilheira de Qor]]. A [[Passagem de Qorhan]] conecta a cidade às rotas ocidentais e ao [[Caminho das Nove Curvas]]. Ferramentas e metais também seguem para Jingyuan e Bei-Tai.
+Dazheng está ligada às minas e passagens da [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]. A [[Passagem de Qorhan]] conecta a cidade às rotas ocidentais e ao [[Caminho das Nove Curvas]]. Ferramentas e metais também seguem para Jingyuan e Bei-Tai.
 
 ## 11. Referências relacionadas
 

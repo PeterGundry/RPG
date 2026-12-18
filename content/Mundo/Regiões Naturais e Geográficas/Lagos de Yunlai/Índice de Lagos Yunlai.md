@@ -5,7 +5,7 @@ aliases:
   - Lagos e Reservatórios de Yunlai
 title: Índice de Lagos de Yunlai
 created: 2026-12-18T03:28:27.722Z
-modified: 2026-12-18T03:29:47.656Z
+modified: 2026-12-18T04:25:01.881Z
 tags:
   - rasura/geografia
   - rasura/hidrografia
@@ -49,5 +49,5 @@ As comunidades utilizam os lagos para pesca, água, navegação, armazenamento d
 - [[Sarga das Águas]]
 - [[Estepes de Orkhun]]
 - [[Florestas de Xuelan]]
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
 - [[Delta de Yunshui]]

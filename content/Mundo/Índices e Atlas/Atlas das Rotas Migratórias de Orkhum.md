@@ -5,7 +5,7 @@ aliases:
   - Rotas das Sete Bandeiras
 title: Atlas das Rotas Migratórias de Orkhun
 created: 2026-12-17T21:05:38.293Z
-modified: 2026-12-18T01:08:27.104Z
+modified: 2026-12-18T04:25:01.661Z
 tags:
   - rasura/geografia
   - rasura/orkhun
@@ -273,7 +273,7 @@ flowchart TB
     
 - [[Lago Qara]]
     
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
     
 - [[Fronteiras Frias de Bei-Tai]]
     

@@ -4,7 +4,7 @@ aliases:
   - Corredor ocidental de Borjigin
 title: Passagem das Três Pedras
 created: 2026-12-18T03:47:04.314Z
-modified: 2026-12-18T03:47:39.805Z
+modified: 2026-12-18T04:25:02.034Z
 tags:
   - rasura/geografia
   - rasura/yunlai
@@ -29,7 +29,7 @@ A vegetação inclui artemísias, gramíneas resistentes, arbustos baixos e pequ
 
 ## 4. Localidades e rotas associadas
 
-[[Borjigin das Três Colinas]], [[Temir-Obo]], [[Cordilheira de Qor]], [[Estrada do Ferro Antigo]]
+[[Borjigin das Três Colinas]], [[Temir-Obo]], [[Mundo/Continentes/Yunlai/Cordilheira de QoR]], [[Estrada do Ferro Antigo]]
 
 ## 5. Infraestrutura
 

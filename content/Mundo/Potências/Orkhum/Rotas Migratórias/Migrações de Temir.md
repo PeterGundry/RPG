@@ -5,7 +5,7 @@ aliases:
   - Caminho do Ferro Antigo
 title: Migrações de Temir
 created: 2026-12-17T23:07:50.344Z
-modified: 2026-12-18T01:03:51.445Z
+modified: 2026-12-18T04:25:01.594Z
 tags:
   - rasura/geografia
   - rasura/orkhun
@@ -240,7 +240,7 @@ As passagens ocidentais estabelecem ligação com a Cordilheira de Qor e os cami
     
 - [[Atlas das Rotas Migratórias de Orkhun]]
     
-- [[Cordilheira de Qor]]
+- [[Mundo/Continentes/Yunlai/Cordilheira de QoR]]
     
 - [[Borjigin]]
     
