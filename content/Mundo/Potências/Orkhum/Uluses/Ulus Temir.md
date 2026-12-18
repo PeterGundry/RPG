@@ -2,54 +2,31 @@
 publish: true
 title: Ulus Temir
 created: 2026-12-17T22:32:02.760Z
-modified: 2026-12-18T00:50:25.314Z
+modified: 2026-12-18T16:46:17.256Z
 tags:
   - rasura/orkhun
   - rasura/ulus
-  - rasura/metalurgia
 ---
 
 
 # Ulus Temir
+*A Bandeira do Ferro*
 
-_A Bandeira do Ferro_
+Temir ocupa os planaltos ocidentais e as regiões minerais próximas à [[Cordilheira de Qor]]. Seus artesãos trabalham ferro, cobre, estanho e ligas, produzindo ferramentas, ferragens, armas, equipamentos de transporte e componentes de oficinas móveis.
 
-Temir é a bandeira das regiões montanhosas e dos planaltos minerais de Orkhun. Sua importância econômica está relacionada à extração de metais, à metalurgia e à produção de ferramentas e equipamentos utilizados pelos demais povos das estepes.
+O ulus preserva uma tradição de forjas desmontáveis e de formação artesanal por famílias. Seu emblema é um martelo sobre uma montanha escura. [[Temir-Obo]] é o principal centro metalúrgico, e [[Tömör Baatar]] é seu líder e representante nas reuniões confederadas.
 
-Diferentemente de muitas comunidades predominantemente pastoris, Temir possui assentamentos mais permanentes, especialmente nas proximidades das minas e das oficinas.
+## Organização e representação
 
-Sua tradição artesanal é transmitida por famílias de ferreiros, fundidores, carpinteiros e trabalhadores especializados em diferentes etapas do processamento de metais.
+O ulus administra suas comunidades, seus acordos de passagem e suas atividades econômicas por meio de lideranças locais, famílias reconhecidas e assembleias. Seus representantes participam do [[Kurultai das Sete Bandeiras]], onde apresentam questões que afetam diferentes bandeiras e os compromissos comuns da Confederação.
 
-## Cultura e identidade
+## Território e rotas
 
-O trabalho manual ocupa posição elevada na cultura de Temir. Conhecimento, habilidade e experiência são considerados elementos fundamentais do prestígio de uma pessoa.
+A descrição física, o clima, a vegetação, os assentamentos e o ciclo sazonal estão registrados em [[Migrações de Temir]]. O centro de referência é [[Temir-Obo]].
 
-Os mestres artesãos são respeitados por sua contribuição material às comunidades, e as oficinas funcionam também como espaços de formação de aprendizes.
+## Documentos relacionados
 
-O emblema da bandeira é um martelo sobre uma montanha escura, acompanhado de uma linha vermelha que representa o metal aquecido.
-
-## Economia e produção
-
-Temir produz ferro, cobre, ferramentas, armas, ferragens de carroças, selas reforçadas e instrumentos de mineração.
-
-Sua especialidade são as forjas móveis e os equipamentos que podem ser reparados durante as migrações.
-
-Os produtos são distribuídos entre os uluses e comercializados com as cidades de Yunjin.
-
-## Arquitetura e assentamentos
-
-As aldeias permanentes utilizam pedra, madeira e estruturas de alvenaria. As oficinas possuem fornos, chaminés, depósitos e pátios de trabalho.
-
-As famílias pastoris continuam utilizando ger, especialmente nos campos de altitude.
-
-[[Temir-Obo]] é o principal centro de produção e formação de artesãos da bandeira.
-
-## Lideranças conhecidas
-
-**Tömör Baatar:** Senhor do Ferro, líder do ulus e uma das autoridades militares da Confederação.
-
-**Farid Kassar:** referência comercial e técnica conhecida pelos circuitos de metalurgia que ligam Temir aos mercados de Yunjin.
-
-## Documento territorial
-
-[[Migrações de Temir]]
+- [[Confederação de Orkhun]]
+- [[As Sete Bandeiras]]
+- [[Atlas das Rotas Migratórias de Orkhun]]
+- [[Personagens de Orkhun]]

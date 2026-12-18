@@ -2,56 +2,31 @@
 publish: true
 title: Ulus Sarga
 created: 2026-12-17T22:32:02.760Z
-modified: 2026-12-18T00:50:14.771Z
+modified: 2026-12-18T16:46:21.986Z
 tags:
   - rasura/orkhun
   - rasura/ulus
-  - rasura/comercio
 ---
 
 
 # Ulus Sarga
+*A Bandeira das Águas*
 
-_A Bandeira das Águas_
+Sarga reúne comunidades dos grandes lagos setentrionais, em especial do [[Lago Qara]]. A pesca, a navegação interior e a construção de embarcações integram sua economia. Seus assentamentos possuem ancoradouros, oficinas de barcos, depósitos de redes e espaços para secagem e conservação de peixes.
 
-Sarga representa os povos das regiões lacustres e das grandes águas setentrionais de Yunlai. Seu território encontra-se principalmente ao redor do [[Lago Qara]], onde rios, ilhas, bosques e áreas úmidas formam uma paisagem diferente daquela das grandes pradarias centrais.
+O emblema da bandeira é uma lua prateada refletida em ondas azuis. Suas famílias também criam animais e negociam com Uruq, Ak-Orun e os centros fluviais de Yunjin. O principal centro é [[Sarga das Águas]], e [[Oyun Sarga]] representa as comunidades lacustres nas assembleias.
 
-A bandeira possui uma tradição econômica vinculada à pesca, à navegação interior e à construção de embarcações.
+## Organização e representação
 
-Seus integrantes são conhecidos por estabelecer comunidades próximas às margens e manter pequenos portos que permitem o transporte de mercadorias entre diferentes assentamentos.
+O ulus administra suas comunidades, seus acordos de passagem e suas atividades econômicas por meio de lideranças locais, famílias reconhecidas e assembleias. Seus representantes participam do [[Kurultai das Sete Bandeiras]], onde apresentam questões que afetam diferentes bandeiras e os compromissos comuns da Confederação.
 
-## Cultura e identidade
+## Território e rotas
 
-A vida de Sarga é organizada de acordo com as condições das águas. A variação dos níveis dos lagos, o congelamento durante o inverno e a disponibilidade de peixes influenciam as atividades comunitárias.
+A descrição física, o clima, a vegetação, os assentamentos e o ciclo sazonal estão registrados em [[Migrações de Sarga]]. O centro de referência é [[Sarga das Águas]].
 
-As famílias transmitem conhecimentos de pesca, navegação, carpintaria naval e conservação de alimentos.
+## Documentos relacionados
 
-A música tradicional apresenta referências frequentes a rios, peixes, aves migratórias e viagens.
-
-O emblema é uma lua prateada refletida em três ondas azuis.
-
-## Economia e produção
-
-Os principais produtos incluem peixes secos e defumados, redes, embarcações, recipientes de madeira, cestos de junco e produtos de couro.
-
-A criação de animais também possui importância, especialmente nas regiões próximas às pastagens meridionais.
-
-Os mercadores de Sarga mantêm contato com Uruq, Ak-Orun e os centros comerciais de Yunjin.
-
-## Arquitetura e assentamentos
-
-As construções permanentes utilizam madeira e pedra, com plataformas elevadas nas áreas mais próximas das águas.
-
-As residências móveis seguem o padrão dos ger, mas os assentamentos lacustres possuem embarcadouros, oficinas de barcos e depósitos de pesca.
-
-O principal centro é [[Sarga das Águas]], que reúne comerciantes, pescadores, artesãos e navegadores.
-
-## Lideranças conhecidas
-
-**Oyun Sarga:** Guardião das Águas e representante das comunidades lacustres.
-
-**Saran Elt:** possui origem em Sarga e mantém relações com as famílias tradicionais da bandeira.
-
-## Documento territorial
-
-[[Migrações de Sarga]]
+- [[Confederação de Orkhun]]
+- [[As Sete Bandeiras]]
+- [[Atlas das Rotas Migratórias de Orkhun]]
+- [[Personagens de Orkhun]]

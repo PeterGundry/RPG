@@ -2,56 +2,31 @@
 publish: true
 title: Ulus Uruq
 created: 2026-12-17T22:32:02.760Z
-modified: 2026-12-18T00:49:46.410Z
+modified: 2026-12-18T16:46:13.021Z
 tags:
   - rasura/orkhun
   - rasura/ulus
-  - rasura/cultura
 ---
 
 
 # Ulus Uruq
+*A Bandeira dos Ventos Cantantes*
 
-_A Bandeira dos Ventos Cantantes_
+Uruq reúne povos dos vales orientais das estepes, sobretudo das áreas conectadas ao [[Rio Long]]. Sua identidade é associada à música, à poesia oral e à preservação de genealogias e narrativas históricas. Os cantores transmitem relatos de migração, acordos familiares, histórias de animais e acontecimentos importantes da Confederação.
 
-Uruq é uma das sete bandeiras de Orkhun e representa os povos que habitam os vales orientais das estepes, especialmente as regiões acompanhadas pelo [[Rio Long]] e seus afluentes.
+A bandeira cria cavalos, ovelhas e caprinos, produz lã, couro, instrumentos e tapetes. Seu emblema apresenta três linhas curvas que representam o vento atravessando um vale. O principal centro cultural é [[Uruq do Vento Baixo]]. [[Yelü Sarai]] é sua representante pública mais conhecida.
 
-A bandeira é conhecida pela tradição musical e pela preservação das histórias transmitidas oralmente. Seus habitantes desenvolveram uma cultura em que a música está presente nas atividades cotidianas, nas viagens, nas cerimônias familiares e nos encontros políticos.
+## Organização e representação
 
-Os cantores de Uruq possuem prestígio em toda a Confederação. São responsáveis por transmitir genealogias, narrativas de migração, acordos familiares, histórias de animais e registros de acontecimentos importantes.
+O ulus administra suas comunidades, seus acordos de passagem e suas atividades econômicas por meio de lideranças locais, famílias reconhecidas e assembleias. Seus representantes participam do [[Kurultai das Sete Bandeiras]], onde apresentam questões que afetam diferentes bandeiras e os compromissos comuns da Confederação.
 
-## Cultura e identidade
+## Território e rotas
 
-A tradição oral é considerada uma das principais formas de preservar a memória coletiva. As histórias são transmitidas por meio de canções, versos e composições que podem ser modificadas conforme a comunidade que as apresenta.
+A descrição física, o clima, a vegetação, os assentamentos e o ciclo sazonal estão registrados em [[Migrações de Uruq]]. O centro de referência é [[Uruq do Vento Baixo]].
 
-As famílias de Uruq valorizam a educação musical desde a infância. É comum que crianças aprendam instrumentos, cantos tradicionais e narrativas históricas antes de receberem formação especializada em um ofício.
+## Documentos relacionados
 
-O emblema da bandeira é composto por três linhas curvas que representam o vento atravessando um vale. Os tecidos cerimoniais utilizam azul, verde, branco e tons avermelhados.
-
-## Economia e produção
-
-Uruq possui criação de cavalos, ovelhas e caprinos, além de atividades de pesca em pequena escala.
-
-Seus principais produtos incluem lã, couro, instrumentos musicais, objetos de madeira, tapetes e produtos derivados do leite.
-
-A proximidade com os rios permite o comércio de peixes secos e outras mercadorias provenientes das comunidades ribeirinhas.
-
-## Arquitetura e assentamentos
-
-As comunidades utilizam ger circulares, mas seus assentamentos maiores também possuem estruturas destinadas às apresentações musicais.
-
-As grandes tendas de recepção são decoradas com tecidos bordados e instrumentos tradicionais.
-
-Pequenos pavilhões de madeira aparecem próximos aos rios e aos bosques, servindo como locais de reunião e descanso.
-
-Seu principal centro cultural é [[Uruq do Vento Baixo]].
-
-## Lideranças conhecidas
-
-**Yelü Sarai:** Senhora dos Cantos e representante pública da bandeira. Sua família é reconhecida pela transmissão das tradições musicais.
-
-**Aruun:** preservador da tradição dos Nove Ventos, respeitado em todas as sete bandeiras.
-
-## Documento territorial
-
-[[Migrações de Uruq]]
+- [[Confederação de Orkhun]]
+- [[As Sete Bandeiras]]
+- [[Atlas das Rotas Migratórias de Orkhun]]
+- [[Personagens de Orkhun]]
