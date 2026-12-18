@@ -4,7 +4,7 @@ aliases:
   - O Mercado das Três Colinas
 title: Borjigin das Três Colinas
 created: 2026-12-17T23:26:59.260Z
-modified: 2026-12-18T01:56:04.898Z
+modified: 2026-12-18T16:54:57.221Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -63,7 +63,7 @@ Borjigin das Três Colinas mantém relações com [[Temir-Obo]] e [[Kar-Tuva]]. 
 
 ## 8. Localidades e referências próximas
 
-- [[Passagem das Três Pedras]] — corredor de saída.
+- [[Mundo/Regiões Naturais e Geográficas/Passagens e Desfiladeiros/Passagem das Três Pedras]] — corredor de saída.
 - [[Vale dos Mensageiros]] — região de pastoreio.
 - [[Fonte de Erden]] — ponto de abastecimento.
 - [[Colina do Falcão]] — marco de orientação.

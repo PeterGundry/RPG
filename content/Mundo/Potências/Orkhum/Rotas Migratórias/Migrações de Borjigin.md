@@ -2,7 +2,7 @@
 publish: true
 title: Migrações de Borjigin
 created: 2026-12-17T23:18:53.198Z
-modified: 2026-12-18T16:50:24.830Z
+modified: 2026-12-18T16:54:57.251Z
 tags:
   - rasura/orkhun
   - rasura/migracoes
@@ -22,7 +22,7 @@ O circuito de Borjigin corresponde às rotas sazonais utilizadas pelas comunidad
 
 ## 2. Pontos territoriais de referência
 
-O principal centro de referência é [[Borjigin das Três Colinas]]. A região de maior identidade geográfica é [[Passagem das Três Pedras]]. Entre os pontos utilizados durante a estação quente está [[Vale dos Mensageiros]]; durante o período frio, as comunidades procuram áreas como [[Fonte de Erden]].
+O principal centro de referência é [[Borjigin das Três Colinas]]. A região de maior identidade geográfica é [[Mundo/Regiões Naturais e Geográficas/Passagens e Desfiladeiros/Passagem das Três Pedras]]. Entre os pontos utilizados durante a estação quente está [[Vale dos Mensageiros]]; durante o período frio, as comunidades procuram áreas como [[Fonte de Erden]].
 
 ## 3. Ciclo anual
 

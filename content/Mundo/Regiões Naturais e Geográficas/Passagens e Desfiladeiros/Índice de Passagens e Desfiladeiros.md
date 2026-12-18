@@ -5,7 +5,7 @@ aliases:
   - Corredores Terrestres de Yunlai
 title: Índice de Passagens e Desfiladeiros
 created: 2026-12-18T03:46:28.654Z
-modified: 2026-12-18T04:25:01.969Z
+modified: 2026-12-18T16:54:57.296Z
 tags:
   - rasura/geografia
   - rasura/rotas
@@ -28,7 +28,7 @@ A abertura de uma passagem depende de clima, neve, chuva, estabilidade das encos
 |---|---|---|---|
 | Desfiladeiro das Nove Curvas | Cordilheira de Qor | Grande travessia ocidental | [[Desfiladeiro das Nove Curvas]] |
 | Passagem de Qorhan | Qorhan | Ligação entre vales e estradas de montanha | [[Passagem de Qorhan]] |
-| Passagem das Três Pedras | Territórios de Borjigin | Corredor de colinas e caravanas | [[Passagem das Três Pedras]] |
+| Passagem das Três Pedras | Territórios de Borjigin | Corredor de colinas e caravanas | [[Mundo/Regiões Naturais e Geográficas/Passagens e Desfiladeiros/Passagem das Três Pedras]] |
 | Passagem do Cavalo Branco | Estepes meridionais | Ligação com Bei-Tai e Shuangmen | [[Passagem do Cavalo Branco]] |
 | Passagem da Lua | Ak-Orun | Caminho entre vales e planaltos frios | [[Passagem da Lua]] |
 | Caminho das Nove Curvas | Yunlai–Sahr | Rota comercial de longa distância | [[Caminho das Nove Curvas]] |
