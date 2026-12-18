@@ -4,7 +4,7 @@ aliases:
   - A Cidade das Rodas
 title: Kar-Tuva
 created: 2026-12-17T23:19:58.592Z
-modified: 2026-12-18T01:56:21.606Z
+modified: 2026-12-18T17:02:48.984Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -75,4 +75,4 @@ A cidade está associada ao [[Ulus Khar-Teng]], mas recebe representantes de tod
 - [[Ulus Khar-Teng]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

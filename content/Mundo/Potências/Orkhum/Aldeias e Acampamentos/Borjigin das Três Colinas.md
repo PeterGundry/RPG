@@ -4,7 +4,7 @@ aliases:
   - O Mercado das Três Colinas
 title: Borjigin das Três Colinas
 created: 2026-12-17T23:26:59.260Z
-modified: 2026-12-18T16:54:57.221Z
+modified: 2026-12-18T17:02:48.923Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -75,4 +75,4 @@ Borjigin das Três Colinas mantém relações com [[Temir-Obo]] e [[Kar-Tuva]]. 
 - [[Ulus Borjigin]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

@@ -2,7 +2,7 @@
 publish: true
 title: Ulus Uruq
 created: 2026-12-17T22:32:02.760Z
-modified: 2026-12-18T16:46:13.021Z
+modified: 2026-12-18T17:02:49.289Z
 tags:
   - rasura/orkhun
   - rasura/ulus
@@ -29,4 +29,4 @@ A descrição física, o clima, a vegetação, os assentamentos e o ciclo sazona
 - [[Confederação de Orkhun]]
 - [[As Sete Bandeiras]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

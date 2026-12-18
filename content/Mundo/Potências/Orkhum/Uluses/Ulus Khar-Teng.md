@@ -2,7 +2,7 @@
 publish: true
 title: Ulus Khar-Teng
 created: 2026-12-17T22:31:16.680Z
-modified: 2026-12-18T16:46:26.662Z
+modified: 2026-12-18T17:02:49.198Z
 tags:
   - rasura/orkhun
   - rasura/ulus
@@ -31,4 +31,4 @@ A descrição física, o clima, a vegetação, os assentamentos e o ciclo sazona
 - [[Confederação de Orkhun]]
 - [[As Sete Bandeiras]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

@@ -4,7 +4,7 @@ aliases:
   - A Aldeia das Forjas
 title: Temir-Obo
 created: 2026-12-17T23:19:51.495Z
-modified: 2026-12-18T01:56:41.138Z
+modified: 2026-12-18T17:02:49.042Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -75,4 +75,4 @@ Temir-Obo mantém relações com [[Borjigin das Três Colinas]] e os mercados de
 - [[Ulus Temir]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

@@ -4,7 +4,7 @@ aliases:
   - A Aldeia das Cem Famílias
 title: Ak-Hara
 created: 2026-12-17T23:19:51.495Z
-modified: 2026-12-18T01:55:58.008Z
+modified: 2026-12-18T17:02:48.902Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -74,4 +74,4 @@ Ak-Hara está ligada às rotas de [[Ak-Orun]] e mantém contato com [[Eren-Khul 
 - [[Ulus Ak-Orun]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

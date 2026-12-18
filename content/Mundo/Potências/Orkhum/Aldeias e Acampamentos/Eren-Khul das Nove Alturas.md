@@ -4,7 +4,7 @@ aliases:
   - O Assentamento dos Observadores
 title: Eren-Khul das Nove Alturas
 created: 2026-12-17T23:22:26.134Z
-modified: 2026-12-18T01:56:17.211Z
+modified: 2026-12-18T17:02:48.952Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -75,4 +75,4 @@ O assentamento mantém relações com [[Ak-Hara]] e [[Temir-Obo]] e participa da
 - [[Ulus Eren-Khul]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

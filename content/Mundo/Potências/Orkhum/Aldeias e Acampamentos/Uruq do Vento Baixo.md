@@ -4,7 +4,7 @@ aliases:
   - O Centro dos Cantores
 title: Uruq do Vento Baixo
 created: 2026-12-17T23:22:26.134Z
-modified: 2026-12-18T01:56:44.406Z
+modified: 2026-12-18T17:02:49.075Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -75,4 +75,4 @@ Uruq do Vento Baixo conecta-se a [[Sarga das Águas]] pelos corredores fluviais 
 - [[Ulus Uruq]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

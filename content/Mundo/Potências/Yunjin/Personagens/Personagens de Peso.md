@@ -5,7 +5,7 @@ aliases:
   - Corte Imperial de Yunjin
 title: Personagens de Yunjin
 created: 2026-12-17T05:51:32.686Z
-modified: 2026-12-18T01:08:04.001Z
+modified: 2026-12-18T17:02:49.340Z
 tags:
   - rasura/personagens
   - rasura/yunlai
@@ -837,4 +837,4 @@ Representante administrativo dos arquivos imperiais e autoridade de consulta em 
     
 - [[Duan Shigu]]
     
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

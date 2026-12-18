@@ -4,7 +4,7 @@ aliases:
   - A Comunidade do Lago Qara
 title: Sarga das Águas
 created: 2026-12-17T23:19:51.495Z
-modified: 2026-12-18T01:56:26.153Z
+modified: 2026-12-18T17:02:49.015Z
 tags:
   - rasura/orkhun
   - rasura/assentamentos
@@ -75,4 +75,4 @@ Sarga das Águas mantém ligação com as comunidades de Uruq e Ak-Orun e partic
 - [[Ulus Sarga]]
 - [[Atlas das Rotas Migratórias de Orkhun]]
 - [[Yunlai]]
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

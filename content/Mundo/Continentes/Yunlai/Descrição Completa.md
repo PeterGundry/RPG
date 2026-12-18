@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-17T14:31:30.475Z
-modified: 2026-12-17T14:31:43.345Z
+modified: 2026-12-18T17:02:48.855Z
 ---
 Yunlai é um dos cinco grandes continentes de Avarra, situado na porção oriental do mundo conhecido. Trata-se de uma extensa massa continental de grande diversidade geográfica, marcada por cordilheiras monumentais, planícies fluviais, florestas temperadas, campos de gramíneas, regiões pantanosas, planaltos secos e extensas estepes. Sua posição geográfica tornou-o historicamente um dos principais centros de circulação de pessoas, mercadorias, conhecimentos e tradições de Avarra.
 
@@ -569,4 +569,4 @@ Sua principal assembleia ocorre em [[Kar-Tuva]], uma enorme comunidade móvel qu
     
 - [[Personagens de Yunjin]]
     
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]

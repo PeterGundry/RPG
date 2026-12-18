@@ -5,7 +5,7 @@ aliases:
   - Geografia de Yunlai
 title: Índice de Yunlai
 created: 2026-12-17T05:37:32.029Z
-modified: 2026-12-18T04:25:01.699Z
+modified: 2026-12-18T17:02:49.385Z
 tags:
   - rasura/indices
   - rasura/geografia
@@ -221,7 +221,7 @@ União política de povos nômades e comunidades pastoris, organizada em sete gr
 
 - [[Personagens de Yunjin]]
     
-- [[Personagens de Orkhun]]
+- [[Altan Khulan]]
     
 - [[Família Shen]]
     
