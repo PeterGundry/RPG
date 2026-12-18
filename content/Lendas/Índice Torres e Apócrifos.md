@@ -5,7 +5,7 @@ aliases:
   - Sete Torres
 title: Índice de Torres e Apócrifos
 created: 2026-12-18T06:24:29.400Z
-modified: 2026-12-18T06:24:44.584Z
+modified: 2026-12-18T06:38:46.755Z
 tags:
   - rasura/lendas
   - rasura/torres
@@ -20,15 +20,15 @@ Este índice reúne as Torres mais frequentemente mencionadas em relatos de expl
 
 ## As sete Torres conhecidas
 
-| Torre | Região associada | Índice | Apócrifo |
-|---|---|---|---|
-| [[Torre dos Nove Tambores]] | Qorhan, Yunlai | Continuidade | [[Huang-Ren, o Imperador sem Amanhã]] |
-| [[Torre do Cavalo Imóvel]] | Eren-Khul, Yunlai | Movimento | [[Aruq, a Égua que Carrega o Horizonte]] |
-| [[Torre do Horizonte Reverso]] | Areias Espelhadas, Sahr | Identidade | [[Zahira, a Senhora de Mil Reflexos]] |
-| [[Torre das Sete Testemunhas]] | Planalto de Dar-Sahil, Nahrim | Palavra | [[Namar, o Notário das Águas]] |
-| [[Torre da Espiral de Cobre]] | Al-Khor, Zafara | Forma | [[Tazir, o Ferreiro da Forma Perfeita]] |
-| [[Torre do Teatro Afogado]] | Ilhas de Myrion, Asteria | Representação | [[Ithar, o Ator sem Última Máscara]] |
-| [[Torre da Barca sem Sol]] | Deserto das Duas Margens, Khemara | Memória | [[Akhmet, o Barqueiro dos Nomes Perdidos]] |
+| Torre                                                    | Região associada                  | Índice        | Apócrifo                                   |
+| -------------------------------------------------------- | --------------------------------- | ------------- | ------------------------------------------ |
+| [[Torre dos Nove Tambores]]                              | Qorhan, Yunlai                    | Continuidade  | [[Huang-Ren, o Imperador sem Amanhã]]      |
+| [[Torre do Cavalo Imóvel]]                               | Eren-Khul, Yunlai                 | Movimento     | [[Aruq, a Égua que Carrega o Horizonte]]   |
+| [[Torre do Horizonte Reverso]]                           | Areias Espelhadas, Sahr           | Identidade    | [[Zahira, a Senhora de Mil Reflexos]]      |
+| [[Torre das Sete Testemunhas]]                           | Planalto de Dar-Sahil, Nahrim     | Palavra       | [[Namar, o Notário das Águas]]             |
+| [[Torre da Espiral de Cobre\|Torre da Espiral de Cobre]] | Al-Khor, Zafara                   | Forma         | [[Tazir, o Ferreiro da Forma Perfeita]]    |
+| [[Torre do Teatro Afogado]]                              | Ilhas de Myrion, Asteria          | Representação | [[Ithar, o Ator sem Última Máscara]]       |
+| [[Torre da Barca sem Sol]]                               | Deserto das Duas Margens, Khemara | Memória       | [[Akhmet, o Barqueiro dos Nomes Perdidos]] |
 
 ## A estrutura não catalogada
 

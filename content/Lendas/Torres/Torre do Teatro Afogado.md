@@ -4,7 +4,7 @@ aliases:
   - Torre do Teatro Afogado
 title: Torre do Teatro Afogado
 created: 2026-12-18T06:34:00.772Z
-modified: 2026-12-18T06:35:49.400Z
+modified: 2026-12-18T06:39:01.426Z
 tags:
   - rasura/torres
   - rasura/santuarios
