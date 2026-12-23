@@ -4,7 +4,7 @@ aliases:
   - Qasr-Azhar
 title: Sultanato de Qasr-Azhar
 created: 2026-12-18T21:06:48.148Z
-modified: 2026-12-18T21:07:26.450Z
+modified: 2026-12-23T19:27:26.831Z
 tags:
   - rasura/sahr
   - rasura/potencias
@@ -80,7 +80,7 @@ A vestimenta inclui túnicas leves, mantos, véus de proteção solar, turbantes
 
 ## 11. Religião e cultura
 
-A população pratica tradições ligadas às Sete Lâmpadas de Sahr, ao culto doméstico dos antepassados, a juramentos de viagem e a santuários de poço. Os estudiosos do sultanato mantêm debates sobre a relação entre luz, reflexo e identidade. As práticas religiosas são descritas em [[Religiões de Khem e Sahr]] e [[As Sete Lâmpadas de Sahr]].
+A população pratica tradições ligadas às Sete Lâmpadas de Sahr, ao culto doméstico dos antepassados, a juramentos de viagem e a santuários de poço. Os estudiosos do sultanato mantêm debates sobre a relação entre luz, reflexo e identidade. As práticas religiosas são descritas em [[Religiões de Khem e Sahr]] e [[Lendas/Apócrifos/Religiões e Divindades/As Sete Lâmpadas de Sahr]].
 
 ## 12. Personagens públicos
 

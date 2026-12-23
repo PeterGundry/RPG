@@ -2,7 +2,7 @@
 publish: true
 title: Índice Meridional de Avarra
 created: 2026-12-18T20:23:03.529Z
-modified: 2026-12-18T20:23:06.857Z
+modified: 2026-12-23T19:27:27.002Z
 tags:
   - rasura/indices
   - rasura/geografia
@@ -39,7 +39,7 @@ Este índice reúne os documentos de Sahr e Khem, conectando geografia física, 
 - [[Personagens de Sahr]]
 - [[Personagens de Khemara]]
 - [[Religiões de Khem e Sahr]]
-- [[As Sete Lâmpadas de Sahr]]
+- [[Lendas/Apócrifos/Religiões e Divindades/As Sete Lâmpadas de Sahr]]
 - [[Panteão de Khemara]]
 - [[Ritos, Templos e Sacerdócios]]
 
