@@ -1,21 +1,56 @@
 ---
 publish: true
+aliases:
+  - Al-Munir
+title: Al-Munir
 created: 2026-12-23T17:09:28.436Z
-modified: 2026-12-23T17:10:24.724Z
+modified: 2026-12-23T17:10:27.714Z
+tags:
+  - rasura/personagens
+  - rasura/sahr
 ---
 
-# Vestimentas e Ofícios de Sahr
 
-As vestimentas de Sahr são adaptadas ao calor, à poeira, à diferença térmica entre dia e noite e à posição social. Túnicas leves, mantos, calças, véus, turbantes, cintos e sandálias são comuns. Tecidos claros refletem melhor a luz, enquanto lã fina e mantos mais espessos são utilizados em planaltos e noites frias.
+# Al-Munir
 
-## Tecidos e materiais
+> [!infobox] Registro biográfico
+> **Idade:** 68 anos
+> **Título ou função:** Mestre emérito da Academia do Verbo
+> **Afiliação:** Nahrim
+> **Potência:** Califado de Nahrim
+> **Residência habitual:** Dar-Nahr
 
-Algodão, linho, lã, seda, couro, fibras de palmeira e tecidos importados são utilizados em roupas e objetos domésticos. Qasr-Azhar é reconhecida por tecidos finos, bordados e adornos de vidro; Nahrim por vestes de estudo e trajes de cerimônia; Zafara por roupas resistentes, cintos de oficina e aventais de trabalho.
+## Aparência
 
-## Ofícios
+Al-Munir é idoso, de barba branca e expressão tranquila. Usa vestes simples de tecido escuro e um bastão de madeira clara. Sua voz é ausente; comunica-se por escrita, gestos e recursos de leitura labial.
 
-Tecelões, tintureiros, bordadores, curtidores, sopradores de vidro, perfumistas, caldeireiros, ferreiros, carpinteiros navais, escribas, oleiros e joalheiros integram as guildas urbanas. A formação ocorre por aprendizado com mestres e participação em oficinas familiares.
+## Origem e formação
 
-## Adornos
+Foi professor de gramática e fonética por décadas, formando cantores, intérpretes e estudiosos. Sua carreira inclui comentários sobre textos antigos, estudo das pausas e análise de variações regionais na pronúncia das Letras Sagradas.
 
-Joias de prata, cobre, ouro, vidro colorido, pedras, contas e tecidos bordados são usados em cerimônias e festivais. Os desenhos geométricos, folhas, estrelas, palmeiras, ondas e motivos de caravanas aparecem em roupas e acessórios.
+## Posição e atividades públicas
+
+Mesmo sem ocupar cargo executivo, mantém reconhecimento como mestre emérito. Seus pareceres são solicitados em questões de fonética, cadência e transmissão textual. Continua recebendo alunos e participando de sessões de estudo.
+
+## Personalidade e hábitos
+
+É paciente, observador e demonstra humor discreto. Prefere que os estudantes apresentem argumentos completos e evita respostas apressadas. Sua comunicação silenciosa reforça o valor atribuído à observação e à escrita.
+
+## Competências e conhecimentos
+
+Fonética, gramática, tradição oral, análise de cadência, leitura de textos e formação acadêmica.
+
+## Relações públicas
+
+É respeitado por Zahra bint Rashid e por professores da Casa das Sete Vozes. Mantém correspondência com estudiosos de outras cidades.
+
+## Presença pública
+
+Sua presença é comum na Academia do Verbo e nos pátios da Grande Biblioteca de Dar-Nahr.
+
+## Referências
+
+[[Casa das Sete Vozes]]; [[Dar-Nahr]]; [[Letras Sagradas]]
+- [[Personagens de Sahr]]
+- [[Sahr]]
+- [[Índice de Sahr]]
