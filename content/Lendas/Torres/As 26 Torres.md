@@ -5,7 +5,7 @@ aliases:
   - Índice das Torres
 title: As 26 Torres
 created: 2026-12-24T20:07:07.347Z
-modified: 2026-12-24T20:07:11.161Z
+modified: 2026-12-24T20:39:12.567Z
 tags:
   - rasura/indices
   - rasura/torres
@@ -52,7 +52,5 @@ As 26 Torres são grandes domínios apócrifos reconhecidos pelos registros de A
 A Torre possui limiar, Índice, câmaras, prova e núcleo. O acesso pode ser condicionado por clima, maré, luz, som ou posição geográfica. A conclusão não garante vínculo: o Djinn mantém vontade própria.
 
 - [[Doutrina das Torres]]
-- [[Magi e as Torres]]
-- [[Natureza dos Djinns de RASURA]]
 - [[Os 26 Djinns]]
 - [[Atlas das 26 Torres]]
