@@ -6,7 +6,7 @@ aliases:
   - Terras do Norte
 title: Veyra
 created: 2026-12-24T06:31:12.949Z
-modified: 2026-12-24T06:31:17.683Z
+modified: 2026-12-24T06:31:24.047Z
 tags:
   - rasura/geografia
   - rasura/continentes
@@ -114,5 +114,3 @@ Os Cartógrafos do Branco empregam mapas táteis, placas de osso, cordas graduad
 
 ### Lendas
 - [[Liturgia das Sete Lareiras]]
-- [[Panteão das Sete Brasas]]
-- [[Torres de Veyra]]
