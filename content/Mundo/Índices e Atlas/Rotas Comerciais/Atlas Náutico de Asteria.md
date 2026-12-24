@@ -2,7 +2,7 @@
 publish: true
 title: Atlas Náutico de Asteria
 created: 2026-12-24T06:15:26.555Z
-modified: 2026-12-24T06:15:34.784Z
+modified: 2026-12-24T06:24:52.420Z
 tags:
   - rasura/atlas
   - rasura/asteria
@@ -18,7 +18,7 @@ O atlas náutico reúne os corredores de navegação que conectam as seis cidade
 
 | Rota | Trajeto | Função |
 |---|---|---|
-| [[Rota das Três Âncoras]] | Kallístria–Myrion–Myrion Exterior | Comércio e ligação entre portos |
+| [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]] | Kallístria–Myrion–Myrion Exterior | Comércio e ligação entre portos |
 | [[Rota de Myrion a Sahr]] | Myrion–Mar das Sete Correntes–portos de Sahr | Comércio intercontinental |
 | [[Travessia das Ilhas do Arco]] | Myrion–Ilhas do Arco Exterior | Cabotagem e pesca |
 | [[Caminho dos Santuários de Delphara]] | Kallístria–Delphara | Peregrinação terrestre e costeira |

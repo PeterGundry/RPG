@@ -2,7 +2,7 @@
 publish: true
 title: Navegação e Construção Naval de Sahr
 created: 2026-12-23T16:57:34.820Z
-modified: 2026-12-23T17:00:58.375Z
+modified: 2026-12-24T06:24:52.347Z
 tags:
   - rasura/instituicoes
   - rasura/sahr
@@ -27,4 +27,4 @@ Pilotos observam estrelas, posição solar, direção dos ventos e característi
 
 ## Rotas
 
-A [[Rota das Sete Velas]] conecta portos de Sahr; a [[Rota das Três Âncoras]] alcança Khem e Asteria; a [[Rota do Mar de Vidro]] atravessa o mar interior.
+A [[Rota das Sete Velas]] conecta portos de Sahr; a [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]] alcança Khem e Asteria; a [[Rota do Mar de Vidro]] atravessa o mar interior.

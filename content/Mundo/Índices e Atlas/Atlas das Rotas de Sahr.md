@@ -2,7 +2,7 @@
 publish: true
 title: Atlas das Rotas de Sahr
 created: 2026-12-18T20:19:59.953Z
-modified: 2026-12-18T20:20:23.057Z
+modified: 2026-12-24T06:24:52.404Z
 tags:
   - rasura/sahr-khem
 ---
@@ -24,7 +24,7 @@ As rotas de Sahr não constituem uma rede única sob autoridade de um soberano. 
 ## Rotas marítimas
 - [[Rota das Sete Velas]] — navegação costeira entre os portos de Sahr.
 - [[Rota do Mar de Vidro]] — transporte através do mar interior e de seus portos.
-- [[Rota das Três Âncoras]] — ligação marítima entre Sahr, Khem e Asteria.
+- [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]] — ligação marítima entre Sahr, Khem e Asteria.
 
 ## Infraestrutura de viagem
 - [[Caravanserais de Sahr]]

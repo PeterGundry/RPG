@@ -4,7 +4,7 @@ aliases:
   - Aru-Het
 title: Aru-Het
 created: 2026-12-18T20:36:52.122Z
-modified: 2026-12-18T20:37:07.586Z
+modified: 2026-12-24T06:24:52.273Z
 tags:
   - rasura/geografia
   - rasura/cidades
@@ -52,7 +52,7 @@ rotas marítimas para Sahr e Asteria; rotas fluviais para Kharu. A cidade conect
 
 ## 9. Referências
 
-[[Litoral de Khemara]]; [[Rota das Três Âncoras]]; [[Navegação Fluvial de Khemara]]
+[[Litoral de Khemara]]; [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]]; [[Navegação Fluvial de Khemara]]
 - [[Khem]]
 - [[Índice de Khem]]
 - [[Atlas das Rotas de Khem]]

@@ -2,7 +2,7 @@
 publish: true
 title: Índice de Asteria
 created: 2026-12-24T06:15:26.555Z
-modified: 2026-12-24T06:15:49.751Z
+modified: 2026-12-24T06:24:52.443Z
 tags:
   - rasura/indices
   - rasura/asteria
@@ -47,7 +47,7 @@ tags:
 - [[Lago das Musas]]
 
 ## Rotas
-- [[Rota das Três Âncoras]]
+- [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]]
 - [[Rota de Myrion a Sahr]]
 - [[Travessia das Ilhas do Arco]]
 - [[Caminho dos Santuários de Delphara]]

@@ -2,7 +2,7 @@
 publish: true
 title: Atlas das Rotas de Khem
 created: 2026-12-18T20:19:59.953Z
-modified: 2026-12-18T20:20:03.181Z
+modified: 2026-12-24T06:24:52.375Z
 tags:
   - rasura/sahr-khem
 ---
@@ -22,7 +22,7 @@ As rotas de Khem são organizadas pelo eixo do [[Rio Ishar]]. O transporte fluvi
 - [[Canal dos Reis]] — corredor de irrigação e transporte no Baixo Khem.
 
 ## Rotas marítimas
-- [[Rota das Três Âncoras]] — ligação costeira entre Khem, Sahr e Asteria.
+- [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]] — ligação costeira entre Khem, Sahr e Asteria.
 
 ## Infraestrutura
 - [[Porto de Per-Nesut]]

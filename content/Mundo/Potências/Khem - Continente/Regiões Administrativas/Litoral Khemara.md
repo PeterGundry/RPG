@@ -2,7 +2,7 @@
 publish: true
 title: Litoral de Khemara
 created: 2026-12-18T21:01:04.778Z
-modified: 2026-12-18T21:01:49.675Z
+modified: 2026-12-24T06:24:52.314Z
 tags:
   - rasura/geografia
   - rasura/administracao
@@ -18,7 +18,7 @@ Portos costeiros, estaleiros, pesca e comércio marítimo. Enseadas protegidas a
 
 Capital ou centro de referência: [[Aru-Het]].
 
-[[Aru-Het]]; [[Rota das Três Âncoras]]; [[Costa de Khemara]]
+[[Aru-Het]]; [[Mundo/Potências/Sahr - Continente/Rotas/Rota das Três Âncoras]]; [[Costa de Khemara]]
 
 ## Administração e economia
 
