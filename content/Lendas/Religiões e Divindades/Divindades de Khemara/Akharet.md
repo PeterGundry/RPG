@@ -4,7 +4,7 @@ aliases:
   - Senhora do Disco Nascente
 title: Akharet
 created: 2026-12-23T19:30:58.424Z
-modified: 2026-12-23T19:31:01.528Z
+modified: 2026-12-24T06:14:28.749Z
 tags:
   - rasura/religioes
   - rasura/divindades
@@ -47,7 +47,6 @@ templos orientados ao horizonte leste, com pátios abertos e eixos de luz Os rec
 Akharet integra o conjunto de potências que ordena a vida khemari. Os templos frequentemente combinam sua veneração com divindades ligadas ao rio, ao sol, ao calendário e à memória, de acordo com a função da cidade.
 
 ## Referências
-- [[Panteão de Khemara]]
 - [[Religiões de Khem e Sahr]]
 - [[Reino de Khemara]]
 - [[Khem]]
