@@ -2,7 +2,7 @@
 publish: true
 title: Índice de Veyra
 created: 2026-12-24T06:15:26.555Z
-modified: 2026-12-24T06:15:58.664Z
+modified: 2026-12-24T06:45:51.653Z
 tags:
   - rasura/indices
   - rasura/veyra
@@ -57,7 +57,7 @@ tags:
 - [[Conselho das Sete Lareiras]]
 - [[Arquivo de Ossos de Veyra]]
 - [[Companhia do Último Farol]]
-- [[Oficinas de Khar-Vey]]
+- [[Observatório Boreal de Veyra]]
 - [[Casas de Cura de Avar-Keth]]
 - [[Magi de Veyra]]
 - [[Ordens da Margem]]
