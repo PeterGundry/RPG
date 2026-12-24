@@ -2,7 +2,7 @@
 publish: true
 title: Religiões de Khem e Sahr
 created: 2026-12-23T19:27:09.042Z
-modified: 2026-12-24T00:10:18.828Z
+modified: 2026-12-24T00:10:59.922Z
 tags:
   - rasura/religioes
   - rasura/sahr
@@ -26,7 +26,7 @@ Khemara desenvolveu uma religião templária e funerária cuja organização aco
 
 ## 2. Divindades e Apócrifos
 
-As tradições religiosas chamam deuses às potências que estruturam o mundo e recebem culto público. Os [[ApócrifosSem título]] são consciências de edições anteriores da realidade, reconhecidas por sua presença em [[Santuários e Torres]] e por seus vínculos com [[Receptáculos]]. Não existe equivalência automática entre uma divindade e um Apócrifo. Alguns relatos populares associam figuras divinas a Djinn poderosos; os estudiosos distinguem culto, mito, manifestação e entidade documentada.
+As tradições religiosas chamam deuses às potências que estruturam o mundo e recebem culto público. Os [[Apócrifos]] são consciências de edições anteriores da realidade, reconhecidas por sua presença em [[Santuários e Torres]] e por seus vínculos com [[Receptáculos]]. Não existe equivalência automática entre uma divindade e um Apócrifo. Alguns relatos populares associam figuras divinas a Djinn poderosos; os estudiosos distinguem culto, mito, manifestação e entidade documentada.
 
 Um deus pode ser venerado em milhares de templos sem que sua existência seja demonstrável por uma aparição física. Um Apócrifo, por outro lado, pode ser identificado por seu Santuário e por padrões de manifestação, mesmo que não receba culto. A palavra “Djinn” é comum em Sahr para entidades sobrenaturais extraordinárias; “Apócrifo” é a classificação de estudo utilizada por pesquisadores do Palimpsesto.
 

@@ -2,7 +2,7 @@
 publish: true
 title: Índice Meridional de Avarra
 created: 2026-12-18T20:23:03.529Z
-modified: 2026-12-24T00:10:18.790Z
+modified: 2026-12-24T00:10:59.886Z
 tags:
   - rasura/indices
   - rasura/geografia
@@ -46,4 +46,4 @@ Este índice reúne os documentos de Sahr e Khem, conectando geografia física, 
 ## Torres e Apócrifos
 - [[Índice de Torres e Apócrifos]] — sete pares anteriormente registrados e a Torre da Página Ausente.
 - [[Índice das Torres Meridionais]] — dezesseis novos pares de Sahr e Khem.
-- [[ApócrifosSem título]] — classificação e terminologia.
+- [[Apócrifos]] — classificação e terminologia.
