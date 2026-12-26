@@ -5,7 +5,7 @@ aliases:
   - Guia de Personagens - Avarra
 title: Guia de Escolha de Origem
 created: 2026-12-26T00:19:37.583Z
-modified: 2026-12-26T00:19:43.755Z
+modified: 2026-12-26T03:33:03.158Z
 tags:
   - rasura/jogadores
   - rasura/geografia
@@ -71,7 +71,7 @@ A [[Liga de Nácar]] oferece uma identidade mais mercantil e insular. Seus habit
 
 **Uma origem em Asteria costuma significar:** familiaridade com o mar e com a vida cívica; formação retórica ou artesanal; contato com viajantes estrangeiros; identidade ligada à cidade ou à ilha de nascimento.
 
-Documentos: [[Asteria]], [[Reino de Asterion]], [[Liga de Nácar]], [[Mar das Sete Correntes]].
+Documentos: [[Asteria]], [[Reino de Asterion]], [[Liga de Nácar]], [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]].
 
 ## Veyra — Montanhas, fiordes e comunidades boreais
 

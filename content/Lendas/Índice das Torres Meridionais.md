@@ -2,7 +2,7 @@
 publish: true
 title: Índice das Torres Meridionais
 created: 2026-12-23T19:43:12.665Z
-modified: 2026-12-23T19:43:16.213Z
+modified: 2026-12-26T03:34:16.047Z
 tags:
   - rasura/lendas
   - rasura/torres
@@ -20,7 +20,7 @@ Este índice reúne as Torres e os Apócrifos acrescentados aos registros dos co
 | Torre | Apócrifo | Domínio | Região |
 |---|---|---|---|
 | [[Torre do Trono de Sal]] | [[Qazhur al-Malik]] | Fronteira e soberania | [[Salar de Qamar]] |
-| [[Torre do Poço sem Fundo]] | [[Umm-Sahra, a Matriarca das Sete Nascentes Invertidas]] | Água e reciprocidade | [[Oásis de Safir]] |
+| [[Torre do Poço sem Fundo]] | [[Umm-Sahra, a Matriarca das Sete Nascentes Invertidas]] | Água e reciprocidade | [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]] |
 | [[Torre dos Mil Véus]] | [[Laythara]] | Identidade e aparência | [[Hajar al-Mir]] |
 | [[Torre do Sol Acorrentado]] | [[Azrak-El]] | Luz e duração | [[Planaltos de Namar]] |
 | [[Torre da Balança Invertida]] | [[Mizan-Khaz]] | Dívida e equivalência | [[Dar-Nahr]] |

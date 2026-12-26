@@ -4,7 +4,7 @@ aliases:
   - Continente das Areias e das Rotas
 title: Sahr
 created: 2026-12-18T20:29:25.488Z
-modified: 2026-12-18T20:29:35.810Z
+modified: 2026-12-26T03:33:02.887Z
 tags:
   - rasura/geografia
   - rasura/continentes
@@ -22,7 +22,7 @@ tags:
 
 Sahr é uma vasta massa continental situada a oeste de [[Yunlai]] e ao norte de [[Khem]]. Sua identidade geográfica é determinada por desertos de areia e pedra, mares interiores, planaltos secos, cadeias montanhosas, vales sazonais, oásis e uma costa extensa recortada por baías e enseadas. Apesar da predominância de ambientes áridos, Sahr não é um deserto contínuo. Suas paisagens variam entre dunas móveis, salares, montanhas minerais, bosques aromáticos, planícies de cascalho, estepes secas, vales agrícolas e regiões costeiras úmidas.
 
-O continente é atravessado por corredores de circulação que conectam poços, cisternas, cidades fortificadas, portos e caravansarais. Esses corredores sustentam uma economia baseada no transporte de longa distância, no comércio de especiarias, tecidos, metais, vidro, sal, perfumes e manufaturas. As rotas de Sahr alcançam [[Yunlai]] pelo oeste e noroeste, [[Khem]] pelo sul e [[Asteria]] pelas travessias do [[Mar das Sete Correntes]].
+O continente é atravessado por corredores de circulação que conectam poços, cisternas, cidades fortificadas, portos e caravansarais. Esses corredores sustentam uma economia baseada no transporte de longa distância, no comércio de especiarias, tecidos, metais, vidro, sal, perfumes e manufaturas. As rotas de Sahr alcançam [[Yunlai]] pelo oeste e noroeste, [[Khem]] pelo sul e [[Asteria]] pelas travessias do [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]].
 
 Três grandes potências dividem a maior parte do território politicamente organizado: o [[Sultanato de Qasr-Azhar]], conhecido por suas casas mercantis, seus portos e sua indústria de vidro; o [[Califado de Nahrim]], cujas instituições de ensino, jurisprudência e Letras Sagradas exercem influência continental; e o [[Reino de Zafara]], reconhecido por sua mineração, metalurgia, arquitetura geométrica e oficinas. Entre essas potências existem cidades autônomas, comunidades de poços, tribos de caravaneiros, portos livres e assentamentos de montanha.
 
@@ -30,7 +30,7 @@ Sahr é um continente de intensa circulação cultural. Mercadores, peregrinos, 
 
 ## 2. Localização e limites
 
-Ao leste, Sahr se aproxima de [[Yunlai]], com o qual se conecta por passagens montanhosas e rotas de caravanas que atravessam as elevações de Qor. Ao sul, o continente encontra [[Khem]], separado em alguns trechos por mares quentes e estreitos navegáveis. A oeste, as costas se abrem para o [[Mar das Sete Correntes]], que conduz às ilhas e penínsulas de Asteria. Ao norte, extensas regiões áridas e planaltos pedregosos conduzem a territórios de menor densidade populacional.
+Ao leste, Sahr se aproxima de [[Yunlai]], com o qual se conecta por passagens montanhosas e rotas de caravanas que atravessam as elevações de Qor. Ao sul, o continente encontra [[Khem]], separado em alguns trechos por mares quentes e estreitos navegáveis. A oeste, as costas se abrem para o [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]], que conduz às ilhas e penínsulas de Asteria. Ao norte, extensas regiões áridas e planaltos pedregosos conduzem a territórios de menor densidade populacional.
 
 ## 3. Regiões naturais
 

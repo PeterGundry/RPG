@@ -2,7 +2,7 @@
 publish: true
 title: Cisternas de Qadim
 created: 2026-12-23T17:18:26.654Z
-modified: 2026-12-23T17:19:10.048Z
+modified: 2026-12-26T03:34:04.297Z
 tags:
   - rasura/referencias
   - rasura/sahr
@@ -15,4 +15,4 @@ As Cisternas de Qadim são estruturas subterrâneas e semienterradas destinadas 
 
 ## Referências
 
-- [[Qadim]]\n- [[Oásis de Qadim]]\n- [[Deserto Branco de Qadim]]\n- [[Estrada dos Poços Antigos]]\n
+- [[Qadim]]\n- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Qadim]]\n- [[Deserto Branco de Qadim]]\n- [[Estrada dos Poços Antigos]]\n

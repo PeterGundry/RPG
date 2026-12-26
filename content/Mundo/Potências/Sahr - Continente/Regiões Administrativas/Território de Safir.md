@@ -2,7 +2,7 @@
 publish: true
 title: Território de Safir
 created: 2026-12-23T17:20:49.872Z
-modified: 2026-12-23T17:21:37.581Z
+modified: 2026-12-26T03:34:16.134Z
 tags:
   - rasura/geografia
   - rasura/administracao
@@ -18,7 +18,7 @@ Oásis, poços, pomares e entrepostos no corredor ocidental. A água é administ
 
 Capital ou centro de referência: [[Qasr-Nur]].
 
-[[Oásis de Safir]]; [[Poços de Safir]]; [[Qasr-Nur]]
+[[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]]; [[Poços de Safir]]; [[Qasr-Nur]]
 
 ## Administração e economia
 

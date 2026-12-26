@@ -2,7 +2,7 @@
 publish: true
 title: Atlas Náutico de Asteria
 created: 2026-12-24T06:15:26.555Z
-modified: 2026-12-24T06:24:52.420Z
+modified: 2026-12-26T03:33:03.035Z
 tags:
   - rasura/atlas
   - rasura/asteria
@@ -26,7 +26,7 @@ O atlas náutico reúne os corredores de navegação que conectam as seis cidade
 | [[Rota do Bronze de Korynth]] | Korynth–Myrion | Transporte de minério e produtos metalúrgicos |
 
 ## Marcos marítimos
-- [[Mar das Sete Correntes]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]
 - [[Golfo de Kallístria]]
 - [[Estreito de Myrion]]
 - [[Cabo das Três Lanternas]]

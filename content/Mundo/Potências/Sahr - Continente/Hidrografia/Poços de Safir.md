@@ -2,7 +2,7 @@
 publish: true
 title: Poços de Safir
 created: 2026-12-23T16:47:29.347Z
-modified: 2026-12-23T16:48:09.507Z
+modified: 2026-12-26T03:34:16.105Z
 tags:
   - rasura/geografia
   - rasura/hidrografia
@@ -26,6 +26,6 @@ O curso de água ou reservatório integra o abastecimento, a economia e a circul
 
 ## Referências
 
-- [[Oásis de Safir]]\n- [[Qasr-Nur]]\n- [[Caravanserais de Sahr]]\n- [[Sahr]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]]\n- [[Qasr-Nur]]\n- [[Caravanserais de Sahr]]\n- [[Sahr]]
 - [[Sultanato de Qasr-Azhar]]
 - [[Atlas Hidrográfico de Khem]]

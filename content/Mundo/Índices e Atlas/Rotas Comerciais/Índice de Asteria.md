@@ -2,7 +2,7 @@
 publish: true
 title: Índice de Asteria
 created: 2026-12-24T06:15:26.555Z
-modified: 2026-12-24T06:24:52.443Z
+modified: 2026-12-26T03:33:02.997Z
 tags:
   - rasura/indices
   - rasura/asteria
@@ -37,7 +37,7 @@ tags:
 - [[Bosques de Aster]]
 
 ## Hidrografia e mares
-- [[Mar das Sete Correntes]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]
 - [[Golfo de Kallístria]]
 - [[Estreito de Myrion]]
 - [[Rio Aster]]

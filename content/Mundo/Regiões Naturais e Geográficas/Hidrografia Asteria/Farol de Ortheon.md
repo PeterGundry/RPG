@@ -2,7 +2,7 @@
 publish: true
 title: Farol de Ortheon
 created: 2026-12-24T06:50:17.330Z
-modified: 2026-12-24T06:52:33.232Z
+modified: 2026-12-26T03:33:02.963Z
 tags:
   - rasura/geografia
   - rasura/asteria
@@ -27,12 +27,12 @@ O marco auxilia a circulação entre portos, enseadas e rotas de mar aberto. Tam
 
 ## 4. Relações territoriais
 
-**Região associada:** [[Mar das Sete Correntes]]  
+**Região associada:** [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]  
 **Localidade ou rota relacionada:** [[Rota de Myrion a Sahr]]
 
 ## 5. Referências
 
 - [[Asteria]]
-- [[Mar das Sete Correntes]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]
 - [[Rota de Myrion a Sahr]]
 - [[Atlas Náutico de Asteria]]

@@ -5,7 +5,7 @@ aliases:
   - Atlas do Mundo Conhecido
 title: Atlas Geral de Avarra
 created: 2026-12-26T00:12:11.131Z
-modified: 2026-12-26T00:12:27.695Z
+modified: 2026-12-26T03:33:03.117Z
 tags:
   - rasura/indices
   - rasura/geografia
@@ -71,7 +71,7 @@ Nem todo lugar relevante é um reino. Em Avarra existem centros urbanos independ
 
 Os oceanos não são espaços vazios entre continentes. Correntes, estreitos, ressacas, bancos de areia, recifes, áreas de gelo e rotas sazonais determinam quais portos prosperam e quais viagens são possíveis.
 
-O [[Atlas Marítimo de Avarra]] reúne os mares e passagens mais importantes. Entre eles estão o [[Mar das Sete Correntes]], o [[Mar de Vidro]], o [[Mar das Nuvens]], o [[Mar das Cinzas]], o [[Mar de Cinábrio]], o [[Oceano Exterior]], o [[Mar Boreal de Veyra]] e o [[Mar Circumpolar de Hrim]].
+O [[Atlas Marítimo de Avarra]] reúne os mares e passagens mais importantes. Entre eles estão o [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]], o [[Mar de Vidro]], o [[Mar das Nuvens]], o [[Mar das Cinzas]], o [[Mar de Cinábrio]], o [[Oceano Exterior]], o [[Mar Boreal de Veyra]] e o [[Mar Circumpolar de Hrim]].
 
 ## 6. Avarra para quem chega de fora
 

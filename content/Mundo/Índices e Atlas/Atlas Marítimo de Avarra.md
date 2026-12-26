@@ -5,7 +5,7 @@ aliases:
   - Atlas dos Oceanos
 title: Atlas Marítimo de Avarra
 created: 2026-12-26T00:18:09.619Z
-modified: 2026-12-26T00:18:12.595Z
+modified: 2026-12-26T03:33:03.074Z
 tags:
   - rasura/indices
   - rasura/maritimo
@@ -27,7 +27,7 @@ A navegação varia entre cabotagem costeira, travessia de mar interior, rotas o
 | Mar ou oceano | Posição | Característica dominante | Ligações |
 |---|---|---|---|
 | [[Oceano Exterior]] | Grandes águas ocidentais e meridionais | Travessias longas, correntes abertas e tempestades | Asteria, Sahr e rotas exteriores |
-| [[Mar das Sete Correntes]] | Entre Asteria e Sahr | Correntes cruzadas e portos insulares | Asterion, Liga de Nácar e Qasr-Azhar |
+| [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]] | Entre Asteria e Sahr | Correntes cruzadas e portos insulares | Asterion, Liga de Nácar e Qasr-Azhar |
 | [[Mar de Vidro]] | Interior de Sahr | Águas salinas, enseadas e comércio de costa | Qasr-Azhar e rotas caravanistas |
 | [[Mar das Nuvens]] | Entre Yunlai e as rotas orientais | Monções, ilhas e navegação sazonal | Haizhou e portos orientais |
 | [[Mar das Cinzas]] | Ao sul de Sahr e a oeste de Khem | Águas quentes, bancos vulcânicos e neblina | Sahr e Khem |
@@ -66,7 +66,7 @@ Os navegadores reconhecem tempestades sazonais, recifes, bancos de areia, corren
 
 ## 7. Índice dos mares
 - [[Oceano Exterior]]
-- [[Mar das Sete Correntes]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]
 - [[Mar de Vidro]]
 - [[Mar das Nuvens]]
 - [[Mar das Cinzas]]

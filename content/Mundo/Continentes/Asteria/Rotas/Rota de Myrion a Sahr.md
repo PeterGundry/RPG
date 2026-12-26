@@ -2,7 +2,7 @@
 publish: true
 title: Rota de Myrion a Sahr
 created: 2026-12-24T06:24:42.683Z
-modified: 2026-12-24T06:25:30.878Z
+modified: 2026-12-26T03:33:02.827Z
 tags:
   - rasura/geografia
   - rasura/rotas
@@ -15,7 +15,7 @@ tags:
 
 ## 1. Identificação e percurso
 
-Travessia marítima entre o porto de Myrion e os portos de Sahr através do [[Mar das Sete Correntes]]. É utilizada por navios mercantes e delegações diplomáticas. Os capitães planejam a travessia conforme a direção das correntes, a estação e a disponibilidade de ilhas de abrigo.
+Travessia marítima entre o porto de Myrion e os portos de Sahr através do [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]. É utilizada por navios mercantes e delegações diplomáticas. Os capitães planejam a travessia conforme a direção das correntes, a estação e a disponibilidade de ilhas de abrigo.
 
 **Ponto de partida:** [[Myrion]]  
 **Destino ou ligação principal:** [[Sahr]]

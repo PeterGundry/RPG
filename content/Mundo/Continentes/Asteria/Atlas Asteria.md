@@ -2,7 +2,7 @@
 publish: true
 title: Atlas de Asteria
 created: 2026-12-24T06:25:56.540Z
-modified: 2026-12-24T06:26:03.858Z
+modified: 2026-12-26T03:33:02.776Z
 tags:
   - rasura/atlas
   - rasura/asteria
@@ -33,7 +33,7 @@ tags:
 - [[Delphara]]
 
 ## Águas e marcos
-- [[Mar das Sete Correntes]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Asteria/Mar das Sete Correntes]]
 - [[Golfo de Kallístria]]
 - [[Estreito de Myrion]]
 - [[Rio Aster]]

@@ -2,7 +2,7 @@
 publish: true
 title: Índice de Sahr
 created: 2026-12-18T20:22:36.796Z
-modified: 2026-12-18T20:22:42.688Z
+modified: 2026-12-26T03:34:16.185Z
 tags:
   - rasura/sahr-khem
 ---
@@ -25,7 +25,7 @@ Sahr é o grande continente das travessias, dos desertos, das cidades-oásis, da
 - [[Planaltos de Namar]]
 - [[Montanhas de Zafara]]
 - [[Costa das Sete Velas]]
-- [[Oásis de Safir]]
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]]
 - [[Vale do Rio Nahr]]
 - [[Salar de Qamar]]
 - [[Bosque de Mirra]]

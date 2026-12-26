@@ -2,7 +2,7 @@
 publish: true
 title: Rota do Incenso Azul
 created: 2026-12-23T17:23:28.025Z
-modified: 2026-12-23T17:25:03.648Z
+modified: 2026-12-26T03:34:16.163Z
 tags:
   - rasura/geografia
   - rasura/rotas
@@ -22,7 +22,7 @@ A rota acompanha vales aromáticos, poços e corredores de dunas estabilizadas. 
 
 ## Pontos de passagem
 
-- [[Bosque de Mirra]]\n- [[Oásis de Safir]]\n- [[Qasr-Nur]]\n- [[Mirzahar]]\n
+- [[Bosque de Mirra]]\n- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]]\n- [[Qasr-Nur]]\n- [[Mirzahar]]\n
 ## Mercadorias e circulação
 
 As cargas mais frequentes incluem incenso, mirra, gomas, óleos, ervas e perfumes. O volume transportado varia conforme estação, disponibilidade de água, condição dos caminhos e demanda dos mercados. Os responsáveis por caravanas ou embarcações mantêm registros de peso, origem, destino, tripulação, animais e taxas de passagem.

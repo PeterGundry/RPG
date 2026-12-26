@@ -4,7 +4,7 @@ aliases:
   - Região de Deserto de Azhar
 title: Deserto de Azhar
 created: 2026-12-26T03:06:30.542Z
-modified: 2026-12-26T03:06:55.343Z
+modified: 2026-12-26T03:34:16.200Z
 tags:
   - rasura/geografia
   - rasura/ecossistemas
@@ -48,5 +48,5 @@ A região integra a paisagem de [[Sahr]] e participa das redes de circulação, 
 
 ## 8. Referências relacionadas
 
-- [[Sultanato de Qasr-Azhar]]\n- [[Oásis de Safir]]\n- [[Rota do Incenso Azul]]\n- [[Estrada dos Poços Antigos]]\n- [[Sahr]]
+- [[Sultanato de Qasr-Azhar]]\n- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]]\n- [[Rota do Incenso Azul]]\n- [[Estrada dos Poços Antigos]]\n- [[Sahr]]
 - [[Índice de Sahr]]

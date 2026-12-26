@@ -4,7 +4,7 @@ aliases:
   - Nahrim
 title: Califado de Nahrim
 created: 2026-12-18T21:06:43.901Z
-modified: 2026-12-18T21:07:38.397Z
+modified: 2026-12-26T03:34:04.275Z
 tags:
   - rasura/sahr
   - rasura/potencias
@@ -46,7 +46,7 @@ Bibliotecas, observatórios, casas de tradução, hospitais e escolas jurídicas
 - [[Distrito Fluvial do Nahr]]: unidade administrativa que reúne cidades, canais e distritos agrícolas do califado.
 - [[Deserto Branco de Qadim]]: salares, postos de poço e mineração de evaporitos.
 - [[Planaltos de Namar]]: passagens, aldeias elevadas e caravanserais.
-- [[Oásis de Qadim]]: entrepostos, jardins e cisternas.
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Qadim]]: entrepostos, jardins e cisternas.
 - [[Distrito de Dar-Nahr]]: sede de governo, ensino e jurisprudência.
 
 ## 6. Cidades

@@ -2,7 +2,7 @@
 publish: true
 title: Casa Azim
 created: 2026-12-23T16:50:05.677Z
-modified: 2026-12-26T02:48:19.452Z
+modified: 2026-12-26T03:34:16.072Z
 tags:
   - rasura/referencias
   - rasura/sahr
@@ -15,4 +15,4 @@ A Casa Azim administra concessões de poços, cisternas, reservatórios e abaste
 
 ## Referências
 
-- [[Oásis de Safir]]\n- [[Poços de Safir]]\n- [[Casas Mercantis de Qasr-Azhar]]\n
+- [[Mundo/Regiões Naturais e Geográficas/Hidrografia Sahr/Oásis de Safir]]\n- [[Poços de Safir]]\n- [[Casas Mercantis de Qasr-Azhar]]\n
