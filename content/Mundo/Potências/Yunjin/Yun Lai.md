@@ -5,7 +5,7 @@ aliases:
   - Geografia de Yunlai
 title: Índice de Yunlai
 created: 2026-12-17T05:37:32.029Z
-modified: 2026-12-18T17:02:49.385Z
+modified: 2026-12-26T00:12:27.619Z
 tags:
   - rasura/indices
   - rasura/geografia
@@ -235,4 +235,4 @@ União política de povos nômades e comunidades pastoris, organizada em sete gr
     
 - [[Tratado das Nove Pegadas]]
     
-- [[Avarra]]
+- [[Atlas Geral de Avarra]]

@@ -5,7 +5,7 @@ aliases:
   - Mapa dos Santuários
 title: Atlas das 26 Torres
 created: 2026-12-24T20:36:03.929Z
-modified: 2026-12-24T20:36:06.643Z
+modified: 2026-12-26T00:12:27.560Z
 tags:
   - rasura/mapas
   - rasura/torres

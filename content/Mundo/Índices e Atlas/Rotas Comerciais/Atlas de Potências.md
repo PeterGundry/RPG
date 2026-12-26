@@ -2,7 +2,7 @@
 publish: true
 title: Atlas das Potências e Povos
 created: 2026-12-26T00:01:24.367Z
-modified: 2026-12-26T00:01:37.075Z
+modified: 2026-12-26T00:12:27.660Z
 tags:
   - rasura/indices
   - rasura/geopolitica
