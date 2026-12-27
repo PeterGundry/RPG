@@ -2,7 +2,7 @@
 publish: true
 title: Guia de Qasr-Azhar
 created: 2026-12-26T00:25:20.543Z
-modified: 2026-12-27T18:05:51.661Z
+modified: 2026-12-27T18:06:51.446Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -31,4 +31,4 @@ A descrição apresenta costumes predominantes e instituições públicas, não 
 ## Navegação
 - [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Atlas das Potências e Povos]]
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]

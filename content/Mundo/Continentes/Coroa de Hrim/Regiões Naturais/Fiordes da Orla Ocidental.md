@@ -2,7 +2,7 @@
 publish: true
 title: Fiordes da Orla Ocidental
 created: 2026-12-26T03:45:20.703Z
-modified: 2026-12-26T03:46:00.770Z
+modified: 2026-12-27T18:08:19.896Z
 tags:
   - rasura/geografia
   - rasura/hrim
@@ -34,9 +34,9 @@ As localidades principais são [[Skeld]]; [[Hrafnvik]]; [[Porto das Correntes Fr
 
 ## Relação com os Varkhai
 
-As comunidades locais fazem parte das redes de abrigo, comércio e parentesco dos [[Povo Varkhai]]. As rotas entre esta região e os demais setores da Coroa são registradas no [[Atlas da Coroa de Hrim]].
+As comunidades locais fazem parte das redes de abrigo, comércio e parentesco dos [[Povo Varkhai]]. As rotas entre esta região e os demais setores da Coroa são registradas no [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]].
 
 ## Referências
 - [[Coroa de Hrim]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 - [[Os Exilados]]

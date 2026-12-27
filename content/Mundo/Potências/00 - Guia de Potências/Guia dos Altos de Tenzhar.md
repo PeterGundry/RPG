@@ -2,7 +2,7 @@
 publish: true
 title: Guia dos Altos de Tenzhar
 created: 2026-12-26T00:27:07.451Z
-modified: 2026-12-27T18:05:51.750Z
+modified: 2026-12-27T18:06:51.519Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -31,4 +31,4 @@ A descrição apresenta costumes predominantes e instituições públicas, não 
 ## Navegação
 - [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Atlas das Potências e Povos]]
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]

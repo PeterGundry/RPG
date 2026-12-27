@@ -5,7 +5,7 @@ aliases:
   - Cosmografia de Avarra
 title: Avarra - Estrutura Planetária
 created: 2026-12-27T18:04:38.411Z
-modified: 2026-12-27T18:05:06.543Z
+modified: 2026-12-27T18:06:51.693Z
 tags:
   - rasura/cosmologia
   - rasura/geografia
@@ -96,7 +96,7 @@ A escala do planeta produz grandes diferenças de viagem. Uma caravana que cruza
 
 ## 10. Referências
 - [[Avarra]]
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]
 - [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Coroa de Hrim]]
 - [[Glossário do Palimpsesto]]

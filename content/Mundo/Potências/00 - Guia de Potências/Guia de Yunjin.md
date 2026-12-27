@@ -2,7 +2,7 @@
 publish: true
 title: Guia de Yunjin
 created: 2026-12-26T00:24:22.185Z
-modified: 2026-12-27T18:05:51.687Z
+modified: 2026-12-27T18:06:51.464Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -31,4 +31,4 @@ A descrição apresenta costumes predominantes e instituições públicas, não 
 ## Navegação
 - [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Atlas das Potências e Povos]]
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]

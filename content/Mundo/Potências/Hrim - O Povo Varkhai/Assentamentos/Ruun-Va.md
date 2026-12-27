@@ -2,7 +2,7 @@
 publish: true
 title: Ruun-Va
 created: 2026-12-27T15:36:17.966Z
-modified: 2026-12-27T15:37:07.229Z
+modified: 2026-12-27T18:08:20.230Z
 tags:
   - rasura/hrim
   - rasura/geografia
@@ -35,10 +35,10 @@ As atividades locais estão ligadas à especialização do assentamento: comunid
 
 ## Relações territoriais
 
-[[Florestas de Rime]]; [[Povo Varkhai]]. O assentamento integra as rotas registradas no [[Atlas da Coroa de Hrim]].
+[[Florestas de Rime]]; [[Povo Varkhai]]. O assentamento integra as rotas registradas no [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]].
 
 ## Referências
 - [[Coroa de Hrim]]
 - [[Povo Varkhai]]
 - [[Os Exilados]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]

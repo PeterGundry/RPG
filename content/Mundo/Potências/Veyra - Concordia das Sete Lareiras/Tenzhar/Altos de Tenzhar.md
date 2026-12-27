@@ -5,7 +5,7 @@ aliases:
   - Altas Montanhas de Tenzhar
 title: Altos de Tenzhar
 created: 2026-12-26T03:39:57.332Z
-modified: 2026-12-26T03:40:04.651Z
+modified: 2026-12-27T18:06:51.541Z
 tags:
   - rasura/veyra
   - rasura/tenzhar
@@ -71,4 +71,4 @@ Avalanches, fendas glaciais, pontes de gelo, tempestades de altitude e deslizame
 - [[Povos de Tenzhar]]
 - [[Cordilheira de Tenzhar]]
 - [[Concordia das Sete Lareiras]]
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]

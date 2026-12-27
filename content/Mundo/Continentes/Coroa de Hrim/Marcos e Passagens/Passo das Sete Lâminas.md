@@ -2,7 +2,7 @@
 publish: true
 title: Passo das Sete Lâminas
 created: 2026-12-26T03:43:04.475Z
-modified: 2026-12-26T03:43:45.638Z
+modified: 2026-12-27T18:08:19.776Z
 tags:
   - rasura/hrim
   - rasura/geografia
@@ -28,5 +28,5 @@ A passagem ou marco é utilizado para orientação, abastecimento, extração ou
 
 ## Referências
 - [[Coroa de Hrim]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 - [[Povo Varkhai]]

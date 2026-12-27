@@ -5,7 +5,7 @@ aliases:
   - Yunlai para Jogadores
 title: Origem em Yunlai
 created: 2026-12-26T00:20:48.764Z
-modified: 2026-12-27T18:05:51.429Z
+modified: 2026-12-27T18:06:51.296Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -38,4 +38,4 @@ Uma personagem originária de Yunlai pode conhecer idiomas locais, produtos, for
 
 ## Leitura complementar
 
-Consulte [[Mundo/Índices e Atlas/Guia de Escolha de Origem]], [[Atlas das Potências e Povos]] e [[Atlas Geral de Avarra]].
+Consulte [[Mundo/Índices e Atlas/Guia de Escolha de Origem]], [[Atlas das Potências e Povos]] e [[Mundo/Índices e Atlas/Atlas Geral de Avarra]].

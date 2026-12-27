@@ -2,7 +2,7 @@
 publish: true
 title: Caminho das Sete Lareiras de Hrim
 created: 2026-12-26T03:47:30.045Z
-modified: 2026-12-26T03:47:39.468Z
+modified: 2026-12-27T18:08:19.984Z
 tags:
   - rasura/hrim
   - rasura/rotas
@@ -30,5 +30,5 @@ A rota é mantida por comunidades locais e utilizada por viajantes, comerciantes
 
 ## Referências
 - [[Coroa de Hrim]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 - [[Povo Varkhai]]

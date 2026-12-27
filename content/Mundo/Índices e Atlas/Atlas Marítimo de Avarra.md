@@ -5,7 +5,7 @@ aliases:
   - Atlas dos Oceanos
 title: Atlas Marítimo de Avarra
 created: 2026-12-26T00:18:09.619Z
-modified: 2026-12-26T03:33:03.074Z
+modified: 2026-12-27T18:06:51.620Z
 tags:
   - rasura/indices
   - rasura/maritimo

@@ -5,7 +5,7 @@ aliases:
   - Mundo Conhecido
 title: O Mundo de Avarra
 created: 2026-12-26T00:29:38.941Z
-modified: 2026-12-27T18:05:51.220Z
+modified: 2026-12-27T18:08:20.099Z
 tags:
   - rasura/avarra
   - rasura/mundo
@@ -35,11 +35,11 @@ O planeta possui estrutura geológica, atmosfera, clima, gravidade, ciclos astro
 ## 4. Documentos de referência
 
 - [[Avarra - Estrutura Planetária]]
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]
 - [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Atlas das Potências e Povos]]
 - [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 
 ## 5. Continentes
 

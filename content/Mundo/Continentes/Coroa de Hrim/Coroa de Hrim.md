@@ -6,7 +6,7 @@ aliases:
   - A Borda Gelada
 title: Coroa de Hrim
 created: 2026-12-26T22:57:38.109Z
-modified: 2026-12-26T22:57:48.019Z
+modified: 2026-12-27T18:08:19.594Z
 tags:
   - rasura/continentes
   - rasura/hrim
@@ -96,7 +96,7 @@ A ausência de Torres é uma característica geográfica e histórica conhecida,
 ## 11. Referências
 - [[Avarra]]
 - [[Avarra - Estrutura Planetária]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 - [[Os Exilados]]
 - [[Povo Varkhai]]
 - [[Exílio das Cinzas]]

@@ -6,7 +6,7 @@ aliases:
   - Povo da Orla
 title: Os Exilados
 created: 2026-12-27T15:38:16.539Z
-modified: 2026-12-27T15:38:42.798Z
+modified: 2026-12-27T18:08:20.303Z
 tags:
   - rasura/povos
   - rasura/hrim
@@ -78,4 +78,4 @@ A tradição oficial de Orkhun reconhece a expulsão do antigo Varkhan como um a
 - [[Orkhun e a Ruptura das Oito Bandeiras]]
 - [[Coroa de Hrim]]
 - [[Varkhall]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]

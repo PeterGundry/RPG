@@ -2,7 +2,7 @@
 publish: true
 title: Baía das Baleias
 created: 2026-12-26T03:42:50.268Z
-modified: 2026-12-26T03:42:56.971Z
+modified: 2026-12-27T18:08:19.625Z
 tags:
   - rasura/hrim
   - rasura/geografia
@@ -28,5 +28,5 @@ A passagem ou marco é utilizado para orientação, abastecimento, extração ou
 
 ## Referências
 - [[Coroa de Hrim]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 - [[Povo Varkhai]]

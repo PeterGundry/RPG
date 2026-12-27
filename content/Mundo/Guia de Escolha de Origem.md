@@ -5,7 +5,7 @@ aliases:
   - Guia de Personagens - Avarra
 title: Guia de Escolha de Origem
 created: 2026-12-27T18:04:38.411Z
-modified: 2026-12-27T18:05:40.438Z
+modified: 2026-12-27T18:06:51.755Z
 tags:
   - rasura/jogadores
   - rasura/geografia
@@ -110,6 +110,6 @@ Documentos: [[Coroa de Hrim]], [[Os Exilados]], [[Povo Varkhai]], [[Exílio das 
 Nenhum povo nasce naturalmente cruel, honrado, supersticioso, sábio, violento ou virtuoso. As descrições deste guia tratam de costumes predominantes e instituições públicas, não de características obrigatórias de cada indivíduo. Dentro de qualquer cultura existem agricultores e aristocratas, artesãos e estudiosos, devotos e céticos, ricos e pobres, viajantes e pessoas que nunca deixaram sua região de nascimento.
 
 ## Navegação
-- [[Atlas Geral de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]
 - [[Atlas das Potências e Povos]]
 - [[Atlas Marítimo de Avarra]]

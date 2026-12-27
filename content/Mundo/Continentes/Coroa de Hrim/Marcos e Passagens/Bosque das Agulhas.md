@@ -2,7 +2,7 @@
 publish: true
 title: Bosque das Agulhas
 created: 2026-12-26T03:43:06.104Z
-modified: 2026-12-26T03:43:13.866Z
+modified: 2026-12-27T18:08:19.643Z
 tags:
   - rasura/hrim
   - rasura/geografia
@@ -28,5 +28,5 @@ A passagem ou marco é utilizado para orientação, abastecimento, extração ou
 
 ## Referências
 - [[Coroa de Hrim]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
 - [[Povo Varkhai]]

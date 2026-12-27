@@ -2,7 +2,7 @@
 publish: true
 title: Hrafnvik
 created: 2026-12-27T15:36:17.966Z
-modified: 2026-12-27T15:36:25.521Z
+modified: 2026-12-27T18:08:20.126Z
 tags:
   - rasura/hrim
   - rasura/geografia
@@ -35,10 +35,10 @@ As atividades locais estão ligadas à especialização do assentamento: centro 
 
 ## Relações territoriais
 
-[[Fiordes da Orla Ocidental]]; [[Povo Varkhai]]. O assentamento integra as rotas registradas no [[Atlas da Coroa de Hrim]].
+[[Fiordes da Orla Ocidental]]; [[Povo Varkhai]]. O assentamento integra as rotas registradas no [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]].
 
 ## Referências
 - [[Coroa de Hrim]]
 - [[Povo Varkhai]]
 - [[Os Exilados]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]

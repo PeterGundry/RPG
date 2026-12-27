@@ -5,7 +5,7 @@ aliases:
   - Atlas do Mundo Conhecido
 title: Atlas Geral de Avarra
 created: 2026-12-26T00:12:11.131Z
-modified: 2026-12-27T18:05:51.771Z
+modified: 2026-12-27T18:06:51.593Z
 tags:
   - rasura/indices
   - rasura/geografia

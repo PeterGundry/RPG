@@ -6,7 +6,7 @@ aliases:
   - Povo da Orla
 title: Povo Varkhai
 created: 2026-12-27T15:38:16.539Z
-modified: 2026-12-27T15:38:56.788Z
+modified: 2026-12-27T18:08:20.323Z
 tags:
   - rasura/povos
   - rasura/hrim
@@ -50,4 +50,4 @@ Os Varkhai mantêm relações comerciais com os povos de Veyra e de Asteria. A r
 - [[Exílio das Cinzas]]
 - [[Coroa de Hrim]]
 - [[Varkhall]]
-- [[Atlas da Coroa de Hrim]]
+- [[Mundo/Índices e Atlas/Atlas da Coroa de Hrim]]
