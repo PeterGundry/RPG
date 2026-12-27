@@ -2,7 +2,7 @@
 publish: true
 title: Guia de Babel
 created: 2026-12-26T00:24:21.348Z
-modified: 2026-12-27T15:48:42.455Z
+modified: 2026-12-27T16:01:24.947Z
 tags:
   - rasura/jogadores
   - rasura/origens
