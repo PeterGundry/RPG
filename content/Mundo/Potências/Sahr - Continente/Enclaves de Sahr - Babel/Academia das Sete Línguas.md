@@ -2,7 +2,7 @@
 publish: true
 title: Academia das Sete Línguas
 created: 2026-12-27T15:46:34.294Z
-modified: 2026-12-27T15:48:42.529Z
+modified: 2026-12-27T15:52:45.605Z
 tags:
   - rasura/instituicoes
   - rasura/magia

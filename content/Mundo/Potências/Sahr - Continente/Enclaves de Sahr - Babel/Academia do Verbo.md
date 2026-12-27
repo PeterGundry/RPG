@@ -2,7 +2,7 @@
 publish: true
 title: Academia do Verbo
 created: 2026-12-27T15:46:34.294Z
-modified: 2026-12-27T15:46:37.136Z
+modified: 2026-12-27T15:53:54.544Z
 tags:
   - rasura/sahr
   - rasura/nahrim

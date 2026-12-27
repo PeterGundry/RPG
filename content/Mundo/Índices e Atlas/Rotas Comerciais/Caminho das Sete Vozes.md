@@ -4,7 +4,7 @@ aliases:
   - Rota Acadêmica de Nahrim
 title: Caminho das Sete Vozes
 created: 2026-12-18T04:16:13.866Z
-modified: 2026-12-18T04:16:39.900Z
+modified: 2026-12-27T15:55:42.884Z
 tags:
   - rasura/comercio
   - rasura/rotas
