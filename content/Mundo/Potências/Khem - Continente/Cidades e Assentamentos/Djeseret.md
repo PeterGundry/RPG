@@ -4,7 +4,7 @@ aliases:
   - Djeseret
 title: Djeseret
 created: 2026-12-18T20:36:52.122Z
-modified: 2026-12-18T20:37:40.457Z
+modified: 2026-12-27T23:46:29.650Z
 tags:
   - rasura/geografia
   - rasura/cidades
