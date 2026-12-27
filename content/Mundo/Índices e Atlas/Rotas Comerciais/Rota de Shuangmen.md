@@ -4,7 +4,7 @@ aliases:
   - Caminho das Duas Portas
 title: Rota de Shuangmen
 created: 2026-12-18T04:16:13.866Z
-modified: 2026-12-18T04:17:59.485Z
+modified: 2026-12-27T15:58:34.458Z
 tags:
   - rasura/comercio
   - rasura/rotas

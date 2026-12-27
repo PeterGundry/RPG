@@ -4,33 +4,13 @@ aliases:
   - Caminho das Folhas e dos Tecidos
 title: Rota do Chá e da Seda
 created: 2026-12-18T04:22:24.926Z
-modified: 2026-12-18T04:23:22.899Z
+modified: 2026-12-27T15:58:57.210Z
 tags:
   - rasura/comercio
   - rasura/rotas
   - rasura/geografia
 ---
 
----
-title: Rota do Chá e da Seda
-aliases:
-- Caminho das Folhas e dos Tecidos
-type: trade-route
-world: Avarra
-origin: as plantações e oficinas de [[Nanshu]] e [[Lianzhou]]
-destination: '[[Jingyuan - Capital Imperial]], os portos de Haizhou e os mercados estrangeiros'
-tags:
-- rasura/comercio
-- rasura/rotas
-- rasura/geografia
-related:
-- '[[Terras Altas de Nanshu]]'
-- '[[Qinghe]]'
-- '[[Heshan]]'
-- '[[Jingyuan - Capital Imperial]]'
-- '[[Lianhai]]'
-- '[[Atlas das Rotas Comerciais]]'
----
 
 # Rota do Chá e da Seda
 *Caminho das Folhas e dos Tecidos*

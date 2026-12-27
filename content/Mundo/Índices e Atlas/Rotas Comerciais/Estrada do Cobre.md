@@ -4,7 +4,7 @@ aliases:
   - Rota das Oficinas de Zafara
 title: Estrada do Cobre
 created: 2026-12-18T04:16:13.866Z
-modified: 2026-12-18T04:17:10.308Z
+modified: 2026-12-27T15:57:06.188Z
 tags:
   - rasura/comercio
   - rasura/rotas

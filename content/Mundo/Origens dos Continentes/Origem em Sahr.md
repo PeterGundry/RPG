@@ -5,7 +5,7 @@ aliases:
   - Sahr para Jogadores
 title: Origem em Sahr
 created: 2026-12-26T00:20:48.764Z
-modified: 2026-12-26T00:21:35.159Z
+modified: 2026-12-27T16:00:27.929Z
 tags:
   - rasura/jogadores
   - rasura/origens

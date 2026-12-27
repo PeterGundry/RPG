@@ -4,7 +4,7 @@ aliases:
   - Cordilheira de Qor
 title: Cordilheira de Qor
 created: 2026-12-18T04:24:27.640Z
-modified: 2026-12-18T04:24:35.193Z
+modified: 2026-12-27T15:56:28.356Z
 tags:
   - rasura/yunlai
   - rasura/geografia

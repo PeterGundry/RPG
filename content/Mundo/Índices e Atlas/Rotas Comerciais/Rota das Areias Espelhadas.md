@@ -4,7 +4,7 @@ aliases:
   - Caminho Mercantil de Qasr-Azhar
 title: Rota das Areias Espelhadas
 created: 2026-12-18T04:16:13.866Z
-modified: 2026-12-18T04:17:24.839Z
+modified: 2026-12-27T15:57:45.290Z
 tags:
   - rasura/comercio
   - rasura/rotas

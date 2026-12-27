@@ -5,7 +5,7 @@ aliases:
   - Sistemas Montanhosos de Yunlai
 title: Índice de Cordilheiras e Montanhas
 created: 2026-12-18T03:24:47.261Z
-modified: 2026-12-18T04:25:01.848Z
+modified: 2026-12-27T15:59:22.943Z
 tags:
   - rasura/geografia
   - rasura/relevo
