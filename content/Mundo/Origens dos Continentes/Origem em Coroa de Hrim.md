@@ -5,7 +5,7 @@ aliases:
   - Coroa de Hrim para Jogadores
 title: Origem em Coroa de Hrim
 created: 2026-12-26T00:20:48.764Z
-modified: 2026-12-26T00:21:08.975Z
+modified: 2026-12-27T18:05:51.258Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -38,4 +38,4 @@ Uma personagem originária de Coroa de Hrim pode conhecer idiomas locais, produt
 
 ## Leitura complementar
 
-Consulte [[Guia de Escolha de Origem]], [[Atlas das Potências e Povos]] e [[Atlas Geral de Avarra]].
+Consulte [[Mundo/Índices e Atlas/Guia de Escolha de Origem]], [[Atlas das Potências e Povos]] e [[Atlas Geral de Avarra]].

@@ -5,7 +5,7 @@ aliases:
   - Liga Insular de Nácar
 title: Liga de Nácar
 created: 2026-12-27T04:39:58.201Z
-modified: 2026-12-27T04:40:07.122Z
+modified: 2026-12-27T18:05:05.961Z
 tags:
   - rasura/potencias
   - rasura/asteria
@@ -61,4 +61,4 @@ A Liga mantém tratados com o [[Reino de Asterion]], mas preserva sua autonomia.
 - [[Asteria]]
 - [[Reino de Asterion]]
 - [[Mar das Sete Correntes]]
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]

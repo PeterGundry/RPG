@@ -2,7 +2,7 @@
 publish: true
 title: Mar de Cinábrio
 created: 2026-12-26T03:36:33.869Z
-modified: 2026-12-26T03:37:06.936Z
+modified: 2026-12-27T18:05:06.304Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ correntes costeiras, sedimentos, recifes, estruturas submersas, variação de vi
 
 ## Relações geográficas
 
-[[Reino de Khemara]]; [[Qad-Mur, a Cidade de Bronze]]; [[Porto das Correntes Baixas]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Reino de Khemara]]; [[Qad-Mur, a Cidade de Bronze]]; [[Porto das Correntes Baixas]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

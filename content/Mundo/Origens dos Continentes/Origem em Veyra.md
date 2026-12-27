@@ -5,7 +5,7 @@ aliases:
   - Veyra para Jogadores
 title: Origem em Veyra
 created: 2026-12-26T00:20:48.764Z
-modified: 2026-12-26T00:21:44.731Z
+modified: 2026-12-27T18:05:51.405Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -38,4 +38,4 @@ Uma personagem originária de Veyra pode conhecer idiomas locais, produtos, form
 
 ## Leitura complementar
 
-Consulte [[Guia de Escolha de Origem]], [[Atlas das Potências e Povos]] e [[Atlas Geral de Avarra]].
+Consulte [[Mundo/Índices e Atlas/Guia de Escolha de Origem]], [[Atlas das Potências e Povos]] e [[Atlas Geral de Avarra]].

@@ -2,7 +2,7 @@
 publish: true
 title: Mar das Âncoras Quebradas
 created: 2026-12-26T03:35:39.209Z
-modified: 2026-12-26T03:35:53.513Z
+modified: 2026-12-27T18:05:06.278Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ recifes ocultos, marés rápidas, cavernas costeiras, tempestades locais e banco
 
 ## Relações geográficas
 
-[[Asteria]]; [[Liga de Nácar]]; [[Passagem de Nácar]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Asteria]]; [[Liga de Nácar]]; [[Passagem de Nácar]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

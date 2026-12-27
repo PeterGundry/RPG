@@ -1,8 +1,8 @@
 ---
 publish: true
 title: Mar de Vidro
-created: 2026-12-26T03:35:39.209Z
-modified: 2026-12-26T03:37:17.433Z
+created: 2026-12-26T03:32:57.581Z
+modified: 2026-12-27T18:05:06.325Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ salinidade variável, bancos de areia, ventos quentes, enseadas rasas e tempesta
 
 ## Relações geográficas
 
-[[Qasr-Azhar]]; [[Nahrim]]; [[Canal de Safira]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Qasr-Azhar]]; [[Nahrim]]; [[Canal de Safira]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

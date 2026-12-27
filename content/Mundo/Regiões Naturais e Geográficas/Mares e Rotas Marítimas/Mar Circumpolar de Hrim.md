@@ -2,7 +2,7 @@
 publish: true
 title: Mar Circumpolar de Hrim
 created: 2026-12-26T03:35:39.209Z
-modified: 2026-12-26T03:35:41.988Z
+modified: 2026-12-27T18:05:06.159Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ gelo móvel, pressão de banquisa, fendas, tempestades polares, águas profundas
 
 ## Relações geográficas
 
-[[Coroa de Hrim]]; [[Povo Varkhai]]; [[Canal das Baleias Brancas]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Coroa de Hrim]]; [[Povo Varkhai]]; [[Canal das Baleias Brancas]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

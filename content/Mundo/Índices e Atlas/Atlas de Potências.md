@@ -2,7 +2,7 @@
 publish: true
 title: Atlas das Potências e Povos
 created: 2026-12-26T00:01:24.367Z
-modified: 2026-12-26T00:12:27.660Z
+modified: 2026-12-27T18:05:51.804Z
 tags:
   - rasura/indices
   - rasura/geopolitica
@@ -54,7 +54,7 @@ Este documento diferencia continentes, Estados e povos. Um continente pode conte
 As relações de Avarra são determinadas por comércio, acesso a água, navegação, segurança das caravanas, prestígio acadêmico e reconhecimento diplomático. Estados rivais podem manter tratados de passagem e comércio; comunidades culturalmente próximas podem pertencer a estruturas políticas diferentes; e cidades independentes podem possuir influência maior que muitos territórios extensos quando controlam rotas ou conhecimentos especializados.
 
 ## 6. Documentos de origem
-- [[Guia de Escolha de Origem]]
+- [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Império de Yunjin]]
 - [[Confederação de Orkhun]]
 - [[Qasr-Azhar]]

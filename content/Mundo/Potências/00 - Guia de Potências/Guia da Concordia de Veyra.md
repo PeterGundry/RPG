@@ -2,7 +2,7 @@
 publish: true
 title: Guia da Concordia de Veyra
 created: 2026-12-26T00:24:23.017Z
-modified: 2026-12-26T00:24:29.226Z
+modified: 2026-12-27T18:05:51.475Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -29,6 +29,6 @@ Origem em família de pescadores, construtores de barco, caçadores, lenhadores,
 A descrição apresenta costumes predominantes e instituições públicas, não uma personalidade obrigatória. Uma personagem dessa origem pode discordar dos costumes de sua comunidade, pertencer a uma minoria local, ter vivido em vários países ou possuir uma história familiar que atravesse fronteiras. A origem informa repertório cultural e experiência social; não determina moralidade, classe social ou destino.
 
 ## Navegação
-- [[Guia de Escolha de Origem]]
+- [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Atlas das Potências e Povos]]
 - [[Atlas Geral de Avarra]]

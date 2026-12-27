@@ -5,7 +5,7 @@ aliases:
   - Atlas da Orla Glacial
 title: Atlas da Coroa de Hrim
 created: 2026-12-25T23:57:33.921Z
-modified: 2026-12-25T23:57:37.141Z
+modified: 2026-12-27T18:05:06.446Z
 tags:
   - rasura/indices
   - rasura/hrim
@@ -49,4 +49,4 @@ A circulação terrestre é limitada por neve, altitude e fendas. Os caminhos ma
 - [[Povo Varkhai]]
 - [[Os Exilados]]
 - [[Exílio das Cinzas]]
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]

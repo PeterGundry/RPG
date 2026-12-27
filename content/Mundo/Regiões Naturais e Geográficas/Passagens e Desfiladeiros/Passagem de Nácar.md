@@ -2,7 +2,7 @@
 publish: true
 title: Passagem de Nácar
 created: 2026-12-27T04:42:07.385Z
-modified: 2026-12-27T04:42:10.145Z
+modified: 2026-12-27T18:05:06.389Z
 tags:
   - rasura/maritimo
   - rasura/rotas
@@ -33,4 +33,4 @@ recifes ocultos, marés fortes e canais que mudam de profundidade.
 [[Liga de Nácar]]; [[Mar das Âncoras Quebradas]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]

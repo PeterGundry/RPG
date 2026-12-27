@@ -2,7 +2,7 @@
 publish: true
 title: Mar das Cinzas
 created: 2026-12-26T03:35:39.209Z
-modified: 2026-12-26T03:36:00.471Z
+modified: 2026-12-27T18:05:06.184Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ gases costeiros, fumarolas, recifes escuros, terremotos submarinos, neblina e al
 
 ## Relações geográficas
 
-[[Sahr]]; [[Khem]]; [[Oceano Exterior]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Sahr]]; [[Khem]]; [[Oceano Exterior]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

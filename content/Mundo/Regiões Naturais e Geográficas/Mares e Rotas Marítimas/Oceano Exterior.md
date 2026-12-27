@@ -2,7 +2,7 @@
 publish: true
 title: Oceano Exterior
 created: 2026-12-26T03:35:39.209Z
-modified: 2026-12-26T03:37:43.813Z
+modified: 2026-12-27T18:05:06.357Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ tempestades de grande escala, correntes de retorno, nevoeiros, ondas longas, ár
 
 ## Relações geográficas
 
-[[Reino de Asterion]]; [[Qasr-Azhar]]; [[Liga de Nácar]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Reino de Asterion]]; [[Qasr-Azhar]]; [[Liga de Nácar]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

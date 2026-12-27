@@ -2,7 +2,7 @@
 publish: true
 title: Mar das Nuvens
 created: 2026-12-26T03:35:39.209Z
-modified: 2026-12-26T03:36:13.616Z
+modified: 2026-12-27T18:05:06.211Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ monções, tempestades, bancos de coral, ilhas baixas e nevoeiros de chuva.
 
 ## Relações geográficas
 
-[[Yunlai]]; [[Costa de Haizhou]]; [[Oceano Exterior]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Yunlai]]; [[Costa de Haizhou]]; [[Oceano Exterior]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

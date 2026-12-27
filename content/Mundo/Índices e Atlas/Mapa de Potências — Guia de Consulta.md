@@ -2,7 +2,7 @@
 publish: true
 title: Mapa de Potências - Guia de Consulta
 created: 2026-12-26T00:19:37.583Z
-modified: 2026-12-26T00:19:59.046Z
+modified: 2026-12-27T18:05:51.826Z
 tags:
   - rasura/indices
   - rasura/geopolitica
@@ -32,4 +32,4 @@ Esta nota oferece um resumo direto das principais potências e dos enclaves inde
 
 ## Relação com o guia de origem
 
-A tabela identifica entidades políticas, mas não determina a origem individual de uma personagem. Para isso, consulte [[Guia de Escolha de Origem]].
+A tabela identifica entidades políticas, mas não determina a origem individual de uma personagem. Para isso, consulte [[Mundo/Índices e Atlas/Guia de Escolha de Origem]].

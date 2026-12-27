@@ -6,7 +6,7 @@ aliases:
   - A Cidade Afogada
 title: Qad-Mur, a Cidade de Bronze
 created: 2026-12-27T15:39:35.758Z
-modified: 2026-12-27T15:40:05.716Z
+modified: 2026-12-27T18:05:06.523Z
 tags:
   - rasura/khem
   - rasura/cidades
@@ -90,4 +90,4 @@ A cidade submersa não possui governo próprio. As comunidades que vivem na cost
 - [[Mar de Cinábrio]]
 - [[Grande Submersão de Qad-Mur]]
 - [[Porto das Correntes Baixas]]
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]

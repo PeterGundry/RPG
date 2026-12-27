@@ -2,7 +2,7 @@
 publish: true
 title: Guia da Cidade de Bronze
 created: 2026-12-26T00:24:06.174Z
-modified: 2026-12-26T00:24:12.659Z
+modified: 2026-12-27T18:05:51.450Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -29,6 +29,6 @@ Origem nas comunidades de superfície que trabalham com o sítio arqueológico o
 A descrição apresenta costumes predominantes e instituições públicas, não uma personalidade obrigatória. Uma personagem dessa origem pode discordar dos costumes de sua comunidade, pertencer a uma minoria local, ter vivido em vários países ou possuir uma história familiar que atravesse fronteiras. A origem informa repertório cultural e experiência social; não determina moralidade, classe social ou destino.
 
 ## Navegação
-- [[Guia de Escolha de Origem]]
+- [[Mundo/Índices e Atlas/Guia de Escolha de Origem]]
 - [[Atlas das Potências e Povos]]
 - [[Atlas Geral de Avarra]]

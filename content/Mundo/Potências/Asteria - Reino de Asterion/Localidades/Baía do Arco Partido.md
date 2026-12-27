@@ -2,7 +2,7 @@
 publish: true
 title: Baía do Arco Partido
 created: 2026-12-27T04:01:19.750Z
-modified: 2026-12-27T04:01:28.225Z
+modified: 2026-12-27T18:05:05.990Z
 tags:
   - rasura/asteria
   - rasura/maritimo
@@ -30,4 +30,4 @@ A atividade local combina navegação, pesca, reparo de embarcações, comércio
 ## Referências
 - [[Liga de Nácar]]
 - [[Asteria]]
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]

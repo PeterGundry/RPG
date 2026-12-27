@@ -2,7 +2,7 @@
 publish: true
 title: Nácar, Porto Livre
 created: 2026-12-27T04:20:33.864Z
-modified: 2026-12-27T04:21:02.608Z
+modified: 2026-12-27T18:05:06.071Z
 tags:
   - rasura/asteria
   - rasura/maritimo
@@ -30,4 +30,4 @@ A atividade local combina navegação, pesca, reparo de embarcações, comércio
 ## Referências
 - [[Liga de Nácar]]
 - [[Asteria]]
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]

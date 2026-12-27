@@ -2,7 +2,7 @@
 publish: true
 title: Mar das Sete Correntes
 created: 2026-12-26T03:32:57.581Z
-modified: 2026-12-26T03:36:59.458Z
+modified: 2026-12-27T18:05:06.241Z
 tags:
   - rasura/geografia
   - rasura/oceanos
@@ -23,7 +23,7 @@ related:
 - '[[Sahr]]'
 - '[[Liga de Nácar]]'
 - '[[Estreito das Três Velas]]'
-- '[[Atlas Marítimo de Avarra]]'
+- '[[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]'
 ---
 
 # Mar das Sete Correntes
@@ -46,8 +46,8 @@ correntes cruzadas, recifes, tempestades repentinas, pirataria e diferenças rá
 
 ## Relações geográficas
 
-[[Asteria]]; [[Sahr]]; [[Liga de Nácar]]; [[Estreito das Três Velas]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Asteria]]; [[Sahr]]; [[Liga de Nácar]]; [[Estreito das Três Velas]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]

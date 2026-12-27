@@ -2,7 +2,7 @@
 publish: true
 title: Mar Boreal de Veyra
 created: 2026-12-26T02:35:00.153Z
-modified: 2026-12-26T02:35:03.916Z
+modified: 2026-12-27T18:05:06.131Z
 tags:
   - rasura/maritimo
   - rasura/geografia
@@ -30,8 +30,8 @@ banquisa, nevoeiro, icebergues, fiordes estreitos, ondas de tempestade e mudanç
 
 ## Relações geográficas
 
-[[Veyra]]; [[Concordia das Sete Lareiras]]; [[Confraria dos Faróis de Varn]]. As rotas e passagens associadas estão registradas no [[Atlas Marítimo de Avarra]].
+[[Veyra]]; [[Concordia das Sete Lareiras]]; [[Confraria dos Faróis de Varn]]. As rotas e passagens associadas estão registradas no [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Mundo/Índices e Atlas/Atlas Marítimo de Avarra]]
 - [[Avarra - Estrutura Planetária]]
