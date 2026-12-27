@@ -2,7 +2,7 @@
 publish: true
 title: Escolhas de Origem - Regiões Especiais
 created: 2026-12-26T00:18:09.619Z
-modified: 2026-12-26T00:18:48.352Z
+modified: 2026-12-27T15:48:42.476Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -18,7 +18,7 @@ Além das grandes potências, Avarra possui lugares cuja identidade é tão espe
 
 Uma pessoa de Babel cresce em contato com a Academia das Sete Línguas, bibliotecas, laboratórios, canais e mercados de instrumentos. A cidade reúne estudantes, magos, tradutores, artesãos e famílias que atendem às instituições acadêmicas. A origem pode envolver formação mágica intensa, mas também pode ser inteiramente civil: barqueiro, copista, cozinheiro, vendedor de papel, trabalhador de canal ou artesão de cerâmica.
 
-Documentos: [[Babel]], [[Academia das Sete Línguas]], [[Torre de Babel]].
+Documentos: [[Babel]], [[Academia das Sete Línguas]], [[Mundo/Potências/Sahr - Continente/Enclaves de Sahr - Babel/Torre de Babel]].
 
 ## Alamut
 

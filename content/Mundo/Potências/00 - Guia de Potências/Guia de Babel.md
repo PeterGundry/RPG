@@ -2,7 +2,7 @@
 publish: true
 title: Guia de Babel
 created: 2026-12-26T00:24:21.348Z
-modified: 2026-12-26T00:25:00.875Z
+modified: 2026-12-27T15:48:42.455Z
 tags:
   - rasura/jogadores
   - rasura/origens
@@ -22,7 +22,7 @@ Origem como aprendiz, assistente de laboratório, copista, pesquisador, guarda d
 
 ## Lugares de referência
 
-[[Babel, Cidade das Sete Línguas]]; [[Torre de Babel]]
+[[Babel, Cidade das Sete Línguas]]; [[Mundo/Potências/Sahr - Continente/Enclaves de Sahr - Babel/Torre de Babel]]
 
 ## O que é importante compreender
 
