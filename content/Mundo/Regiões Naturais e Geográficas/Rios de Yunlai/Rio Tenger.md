@@ -4,7 +4,7 @@ aliases:
   - Curso de água das pastagens centrais
 title: Rio Tenger
 created: 2026-12-18T03:48:34.252Z
-modified: 2026-12-18T03:50:19.165Z
+modified: 2026-12-27T17:58:23.886Z
 tags:
   - rasura/geografia
   - rasura/yunlai
