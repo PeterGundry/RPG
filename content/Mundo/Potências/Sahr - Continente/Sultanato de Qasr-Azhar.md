@@ -4,7 +4,7 @@ aliases:
   - Qasr-Azhar
 title: Sultanato de Qasr-Azhar
 created: 2026-12-18T21:06:48.148Z
-modified: 2026-12-23T19:27:26.831Z
+modified: 2026-12-27T20:00:22.715Z
 tags:
   - rasura/sahr
   - rasura/potencias
@@ -36,7 +36,7 @@ O direito comercial é formalizado por contratos escritos, selos de família, te
 
 ## 4. As Sete Casas Mercantis
 
-[[Casas Mercantis de Qasr-Azhar]] reúne as famílias que controlam setores importantes da economia. A [[Casa Mir]] está associada à dinastia e à indústria de vidro; a [[Casa Qadir]] à navegação e às frotas; a [[Casa Zahir]] às especiarias, resinas e perfumes; a [[Casa Namar]] aos metais e armamentos; a [[Casa Saffar]] às oficinas, instrumentos e patrocínio de inventores; a [[Casa Raqim]] à correspondência, seguros e serviços de informação comercial; e a [[Casa Azim]] aos reservatórios, poços e sistemas de abastecimento.
+[[Casas Mercantis de Qasr-Azhar]] reúne as famílias que controlam setores importantes da economia. A [[Casa Mir]] está associada à dinastia e à indústria de vidro; a [[Mundo/Potências/Sahr - Continente/Cidades e Assentamentos/Instituições e Cultura/Casa Qadir]] à navegação e às frotas; a [[Casa Zahir]] às especiarias, resinas e perfumes; a [[Mundo/Potências/Sahr - Continente/Cidades e Assentamentos/Instituições e Cultura/Casa Namar]] aos metais e armamentos; a [[Casa Saffar]] às oficinas, instrumentos e patrocínio de inventores; a [[Casa Raqim]] à correspondência, seguros e serviços de informação comercial; e a [[Mundo/Potências/Sahr - Continente/Cidades e Assentamentos/Instituições e Cultura/Casa Azim]] aos reservatórios, poços e sistemas de abastecimento.
 
 As casas possuem armazéns, representantes em cidades estrangeiras, caravanas próprias e contratos de longa duração. Sua influência decorre de patrimônio, reputação, rede de correspondentes e capacidade de cumprir compromissos.
 
