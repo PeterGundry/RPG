@@ -2,7 +2,7 @@
 publish: true
 title: Índice de Sahr
 created: 2026-12-18T20:22:36.796Z
-modified: 2026-12-26T03:34:16.185Z
+modified: 2026-12-27T23:38:21.146Z
 tags:
   - rasura/sahr-khem
 ---
@@ -37,7 +37,7 @@ Sahr é o grande continente das travessias, dos desertos, das cidades-oásis, da
 
 ## Regiões administrativas
 - [[Distrito Fluvial do Nahr]]
-- [[Distrito de Dar-Nahr]]
+- [[Mundo/Potências/Sahr - Continente/Regiões Administrativas/Distrito de Dar-Nahr]]
 
 ## Cidades e assentamentos
 - [[Mirzahar]]

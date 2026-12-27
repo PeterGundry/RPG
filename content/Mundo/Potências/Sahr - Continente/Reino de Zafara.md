@@ -4,7 +4,7 @@ aliases:
   - Zafara
 title: Reino de Zafara
 created: 2026-12-18T21:06:46.055Z
-modified: 2026-12-18T21:07:32.851Z
+modified: 2026-12-27T23:37:15.846Z
 tags:
   - rasura/sahr
   - rasura/potencias
@@ -37,7 +37,7 @@ A administração é organizada em distritos de mineração, cidades de manufatu
 ## 4. Regiões administrativas
 
 - [[Montanhas de Zafara]]: mineração e pastoreio de altitude.
-- [[Distrito de Al-Zafira]]: governo, manufatura e comércio.
+- [[Mundo/Potências/Sahr - Continente/Regiões Administrativas/Distrito de Al-Zafira]]: governo, manufatura e comércio.
 - [[Vale de Al-Khor]]: forjas e oficinas de metal.
 - [[Planaltos de Qarash]]: pedreiras e fortalezas.
 - [[Corredor de Madrun]]: transporte e comércio de ferramentas.

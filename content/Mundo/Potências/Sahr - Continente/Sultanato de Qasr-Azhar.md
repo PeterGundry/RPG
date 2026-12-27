@@ -4,7 +4,7 @@ aliases:
   - Qasr-Azhar
 title: Sultanato de Qasr-Azhar
 created: 2026-12-18T21:06:48.148Z
-modified: 2026-12-27T20:00:22.715Z
+modified: 2026-12-27T23:38:59.052Z
 tags:
   - rasura/sahr
   - rasura/potencias
@@ -44,7 +44,7 @@ As casas possuem armazéns, representantes em cidades estrangeiras, caravanas pr
 
 O sultanato é organizado em distritos de porto, províncias de oásis e territórios de rota.
 
-- [[Distrito de Mirzahar]]: núcleo político, mercantil e artesanal da capital.
+- [[Mundo/Potências/Sahr - Continente/Regiões Administrativas/Distrito de Mirzahar]]: núcleo político, mercantil e artesanal da capital.
 - [[Território de Safir]]: oásis, poços, pomares e entrepostos.
 - [[Costa das Sete Velas]]: portos, estaleiros, pesca e navegação.
 - [[Deserto de Azhar]]: corredores de caravanas, dunas e postos de água.
