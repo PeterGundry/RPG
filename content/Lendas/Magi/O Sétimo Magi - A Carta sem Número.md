@@ -7,7 +7,7 @@ aliases:
   - A Anomalia
 title: O Sétimo Magi - A Carta sem Número
 created: 2026-12-29T00:45:34.021Z
-modified: 2026-12-29T00:46:16.814Z
+modified: 2026-12-29T01:12:32.688Z
 tags:
   - rasura/magi
   - rasura/magi/setimo
@@ -50,16 +50,6 @@ A característica excepcional do Sétimo é a ausência de uma posição arquet�
 ## Relação com a calamidade atual
 
 A calamidade que acompanha o surgimento das Torres e a expansão das Rasuras é posterior ao nascimento do Sétimo. Não existe equivalência automática entre ambos os acontecimentos. A sétima presença pode ter relevância para compreender a crise, mas a cronologia não autoriza concluir que a tenha causado.
-
-## Registro do personagem
-
-- **Nome:** a definir pelo jogador.
-- **Idade:** a definir pelo jogador.
-- **Origem:** a definir dentro de Avarra.
-- **Sílaba-Raiz:** a definir.
-- **Título pessoal:** a desenvolver durante a campanha.
-- **Manifestação:** a descobrir em jogo.
-- **Relações familiares e culturais:** a definir pelo jogador.
 
 ## Referências
 

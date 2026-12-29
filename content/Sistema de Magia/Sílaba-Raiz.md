@@ -6,7 +6,7 @@ aliases:
   - Assinatura primordial
 title: Sílaba-Raiz
 created: 2026-12-18T06:50:12.250Z
-modified: 2026-12-18T06:51:47.505Z
+modified: 2026-12-29T16:25:05.499Z
 tags:
   - rasura/magia
 ---
