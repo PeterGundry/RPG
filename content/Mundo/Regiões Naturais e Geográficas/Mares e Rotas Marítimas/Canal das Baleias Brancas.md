@@ -2,7 +2,7 @@
 publish: true
 title: Canal das Baleias Brancas
 created: 2026-12-27T18:09:12.839Z
-modified: 2026-12-27T18:09:16.215Z
+modified: 2026-12-29T16:41:15.211Z
 tags:
   - rasura/maritimo
   - rasura/rotas
@@ -33,4 +33,4 @@ gelo à deriva, pressão da banquisa, fechamento repentino e tempestades polares
 [[Coroa de Hrim]]; [[Povo Varkhai]]; [[Mar Circumpolar de Hrim]].
 
 ## Referências
-- [[Atlas Marítimo de Avarra]]
+- [[Atlas Marítimo de Avarra 1]]

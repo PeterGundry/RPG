@@ -5,7 +5,7 @@ aliases:
   - Cosmografia de Avarra
 title: Avarra - Estrutura Planetária
 created: 2026-12-27T18:04:38.411Z
-modified: 2026-12-27T18:06:51.732Z
+modified: 2026-12-29T16:41:15.125Z
 tags:
   - rasura/cosmologia
   - rasura/geografia
@@ -65,7 +65,7 @@ Não existe uma estação universal simultânea em todo o planeta. Enquanto uma 
 
 ## 6. Continentes e oceanos
 
-A superfície emersa reconhecida pelos cartógrafos está dividida em seis grandes continentes: [[Yunlai]], [[Sahr]], [[Khem]], [[Asteria]], [[Veyra]] e [[Coroa de Hrim]]. A distribuição dos oceanos e mares está registrada no [[Atlas Marítimo de Avarra]].
+A superfície emersa reconhecida pelos cartógrafos está dividida em seis grandes continentes: [[Yunlai]], [[Sahr]], [[Khem]], [[Asteria]], [[Veyra]] e [[Coroa de Hrim]]. A distribuição dos oceanos e mares está registrada no [[Atlas Marítimo de Avarra 1]].
 
 A [[Coroa de Hrim]] ocupa latitudes extremas e acompanha grande parte da circunferência planetária como um cinturão continental glacial. Ela não é uma parede vertical nem uma borda do planeta: é uma extensa região de terras, penínsulas, plataformas de gelo e estreitos que acompanha as águas circumpolares.
 
@@ -97,7 +97,7 @@ A escala do planeta produz grandes diferenças de viagem. Uma caravana que cruza
 ## 10. Referências
 - [[Avarra]]
 - [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]
-- [[Atlas Marítimo de Avarra]]
+- [[Atlas Marítimo de Avarra 1]]
 - [[Coroa de Hrim]]
 - [[Glossário do Palimpsesto]]
 - [[Margem em Branco]]

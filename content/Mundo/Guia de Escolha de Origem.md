@@ -5,7 +5,7 @@ aliases:
   - Guia de Personagens - Avarra
 title: Guia de Escolha de Origem
 created: 2026-12-27T18:04:38.411Z
-modified: 2026-12-27T18:06:51.755Z
+modified: 2026-12-29T16:41:15.172Z
 tags:
   - rasura/jogadores
   - rasura/geografia
@@ -112,4 +112,4 @@ Nenhum povo nasce naturalmente cruel, honrado, supersticioso, sábio, violento o
 ## Navegação
 - [[Mundo/Índices e Atlas/Atlas Geral de Avarra]]
 - [[Atlas das Potências e Povos]]
-- [[Atlas Marítimo de Avarra]]
+- [[Atlas Marítimo de Avarra 1]]
