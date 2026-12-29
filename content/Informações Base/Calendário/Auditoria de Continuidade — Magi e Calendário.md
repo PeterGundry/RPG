@@ -6,7 +6,7 @@ aliases:
   - Continuidade da cronologia
 title: Auditoria de Continuidade - Magi e Calendário
 created: 2026-12-29T00:50:56.659Z
-modified: 2026-12-29T00:52:36.535Z
+modified: 2026-12-29T01:01:51.682Z
 tags:
   - rasura/continuidade
   - rasura/magi
@@ -51,7 +51,3 @@ O nascimento do Sétimo foi situado em 822 EC e não causou desastre imediato. A
 ## 9. Calendário
 
 O calendário civil possui doze meses de trinta dias, cinco Dias da Margem e um sexto dia de ajuste a cada quatro anos. O presente recomendado é 842 EC. As festas regionais podem utilizar fenômenos naturais móveis e não devem ser forçadas a coincidir com uma estação que não existe naquela latitude.
-
-## 10. Revisão do site indicado
-
-A URL `https://petergundry.github.io/RPG/` não pôde ser carregada nesta sessão por indisponibilidade de acesso. Portanto, este pacote não afirma ter inspecionado ou alterado as páginas publicadas no site. As alterações aqui registradas foram feitas com base no texto fornecido no arquivo de referência do usuário. Para uma auditoria página por página do site, será necessário disponibilizar uma exportação Markdown/HTML, PDF ou capturas das páginas.
